@@ -1,10 +1,37 @@
 window.AMW_DATA_UPDATES = {
   meta: {
-    version: "1.6.70",
-    lastUpdated: "November 28, 2026",
-    currentFinding: "Alberta lists $75,000 approved for Music Cities Convention hosting and $10,000 for Purple City's Indigenous showcase. Payment, matching costs and any link to Action Plan funding remain unverified."
+    version: "1.6.71",
+    lastUpdated: "November 29, 2026",
+    currentFinding: "Alberta lists $21,295 approved for SongRise in Peace River, alongside a separate $5,000 Town award. Payment, artist compensation and any Action Plan role remain unverified."
   },
   sources: [
+    {
+      id: "songrise-conference-2026-nov29",
+      title: "SongRise Music Conference 2026",
+      publisher: "SongRise / Community Futures Peace Country",
+      type: "Organizer program and recording link",
+      date: "Undated page for October 2–3, 2026. Accessed November 29, 2026.",
+      url: "https://www.songriseconference.ca/",
+      note: "The organizer lists a two-day Peace River program with songwriting workshops, demo feedback, recording and a showcase. The site marks registration closed and links a publicly accessible page labelled SongRise 26. The records leave attendance, artist and mentor fees, spending and longer-term outcomes unverified."
+    },
+    {
+      id: "peace-river-songrise-grant-apr13",
+      title: "April 13 Peace River Council minutes: grant award to Community Futures",
+      publisher: "Town of Peace River",
+      type: "Municipal grant award",
+      date: "April 13, 2026. Accessed November 29, 2026.",
+      url: "https://peaceriver.civicweb.net/document/159365/2026%2004%2013%20Regular%20Council%20Meeting%20Minutes.pdf?handle=3A92778AEF6E4AF386B0C334584136EC#page=3",
+      note: "On PDF page 3, carried motion 26-04-090 awards $5,000 to Community Futures. The Town's March 23 council highlights identify the $5,000 application as support for the SongRise Music Conference. The award motion gives no disbursement date or cost breakdown."
+    },
+    {
+      id: "peace-river-songrise-application-mar23",
+      title: "March 23 Peace River Council highlights: SongRise funding request",
+      publisher: "Town of Peace River",
+      type: "Municipal grant application record",
+      date: "March 27, 2026. Accessed November 29, 2026.",
+      url: "https://www.peaceriver.ca/news/council-highlights-march-23-2026",
+      note: "The Town identifies Community Futures Peace Country's $5,000 presentation to Council as a request for the SongRise Music Conference. The April 13 award is recorded separately in the Council minutes."
+    },
     {
       id: "cip-project-intake1-approvals-nov3",
       title: "Community Initiatives Program Project-Based Approved Applicants 2026–27",
@@ -826,6 +853,14 @@ window.AMW_DATA_UPDATES = {
     }
   ],
   briefItems: [
+    {
+      date: "November 29, 2026",
+      label: "Regional music funding",
+      title: "Provincial and municipal records identify grants for Peace River's SongRise",
+      summary: "Page 2 of Alberta's November 3 Community Initiatives Program list shows $21,295 approved for Community Futures Peace Country to cover SongRise hosting costs. Peace River's council records show a separate $5,000 award. The organizer lists an October 2–3 songwriting, recording and performance program and links a 2026 recording page.",
+      finding: "The provincial intake and Town award both predate the April 30 Action Plan launch. These records give the audit a regional artist-development funding example. The next checks are payment, the costs each grant covered, attendance and artist and mentor compensation. An Action Plan funding link or Commission role remains unverified.",
+      sourceIds: ["cip-project-intake1-approvals-nov3", "peace-river-songrise-grant-apr13", "peace-river-songrise-application-mar23", "songrise-conference-2026-nov29", "cip-project-gate-aug2", "action-plan"]
+    },
     {
       date: "November 28, 2026",
       label: "Provincial grant approvals",
