@@ -1,10 +1,28 @@
 window.AMW_DATA_UPDATES = {
   meta: {
-    version: "1.6.71",
-    lastUpdated: "November 29, 2026",
-    currentFinding: "Alberta lists $21,295 approved for SongRise in Peace River, alongside a separate $5,000 Town award. Payment, artist compensation and any Action Plan role remain unverified."
+    version: "1.6.72",
+    lastUpdated: "November 30, 2026",
+    currentFinding: "Calgary's Downtown in Motion recipient list shows $124,475 in municipal grants across Parksgiving Music Stage, Phil in the Park and Piano Project YYC."
   },
   sources: [
+    {
+      id: "calgary-downtown-in-motion-recipients-oct29",
+      title: "2026 Downtown In Motion Grant List of Recipients",
+      publisher: "City of Calgary",
+      type: "Municipal grant recipient list",
+      date: "October 29, 2026 update. Accessed November 30, 2026.",
+      url: "https://www.calgary.ca/content/dam/www/programs-services/parks-recreation/arts-and-culture-in-calgary/downtown-in-motion-grant/downtown-in-motion-2026-recipients.pdf",
+      note: "The City lists $24,475 to Huggabowl Food Outreach for Parksgiving Music Stage, $50,000 to the Calgary Philharmonic Society for Phil in the Park and $50,000 to the Esther Honens International Piano Competition Foundation for Piano Project YYC. The table identifies the recipients and amounts granted. Payment dates, project costs and artist fees remain unverified."
+    },
+    {
+      id: "calgary-downtown-in-motion-rules-nov30",
+      title: "Downtown in Motion Grant",
+      publisher: "City of Calgary",
+      type: "Municipal funding and reporting requirements",
+      date: "Accessed November 30, 2026.",
+      url: "https://www.calgary.ca/arts-culture/downtown-in-motion-grant.html",
+      note: "The program supports publicly accessible downtown arts, culture and sports projects. The City can cover up to 75% of eligible costs and requires at least 25% from applicants in cash or sponsorship. Its closeout instructions call for a final report, a financial statement and project photos."
+    },
     {
       id: "songrise-conference-2026-nov29",
       title: "SongRise Music Conference 2026",
@@ -853,6 +871,14 @@ window.AMW_DATA_UPDATES = {
     }
   ],
   briefItems: [
+    {
+      date: "November 30, 2026",
+      label: "Municipal music funding",
+      title: "Calgary lists $124,475 in grants for three downtown music projects",
+      summary: "The City of Calgary's October 29 Downtown in Motion recipient list shows $24,475 for Huggabowl Food Outreach's Parksgiving Music Stage, $50,000 for the Calgary Philharmonic Society's Phil in the Park and $50,000 for the Honens foundation's Piano Project YYC.",
+      finding: "These three awards give the audit a municipal funding baseline for publicly accessible music. The program requires at least 25% in cash or sponsorship from applicants and a final report and financial statement. Follow up on actual contributions, disbursements, artist compensation and public participation. Any link to the provincial Action Plan or Music Commission remains unverified.",
+      sourceIds: ["calgary-downtown-in-motion-recipients-oct29", "calgary-downtown-in-motion-rules-nov30"]
+    },
     {
       date: "November 29, 2026",
       label: "Regional music funding",
