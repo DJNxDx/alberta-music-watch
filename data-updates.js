@@ -1,10 +1,19 @@
 window.AMW_DATA_UPDATES = {
   meta: {
-    version: "1.6.72",
-    lastUpdated: "November 30, 2026",
-    currentFinding: "Calgary's Downtown in Motion recipient list shows $124,475 in municipal grants across Parksgiving Music Stage, Phil in the Park and Piano Project YYC."
+    version: "1.6.73",
+    lastUpdated: "December 1, 2026",
+    currentFinding: "BreakOut West sets a December 9 opening for 2027 Edmonton showcase applications and promises selected acts an honorarium of an undisclosed amount."
   },
   sources: [
+    {
+      id: "breakout-west-2027-showcase-terms-dec1",
+      title: "BreakOut West 2027 showcase submissions",
+      publisher: "BreakOut West / Western Canadian Music Alliance",
+      type: "Organizer application and compensation terms",
+      date: "2027 intake page. Accessed December 1, 2026.",
+      url: "https://breakoutwest.ca/festival/showcase-submissions/",
+      note: "The 2027 web page lists a December 9, 2026 opening and a February 10, 2027 deadline. It lists regular application fees of $40.50 for music industry association members and $45 for non-members. The jury considers submission materials, conference goals and artist history. Selected acts are offered two performance opportunities and one honorarium per act. The honorarium amount is undisclosed. The downloadable PDF linked from the page covers the 2026 festival."
+    },
     {
       id: "calgary-downtown-in-motion-recipients-oct29",
       title: "2026 Downtown In Motion Grant List of Recipients",
@@ -871,6 +880,14 @@ window.AMW_DATA_UPDATES = {
     }
   ],
   briefItems: [
+    {
+      date: "December 1, 2026",
+      label: "Showcase access and artist pay",
+      title: "BreakOut West publishes Edmonton showcase application and pay terms",
+      summary: "The organizer's 2027 showcase page says applications open December 9 and close February 10. It lists regular fees of $40.50 for music industry association members and $45 for non-members. Selected acts are offered two performance opportunities and one honorarium per act. The organizer has yet to publish the amount.",
+      finding: "Alberta reported $200,000 in host-bid support and projected at least 12 Alberta acts. That gives the audit two concrete checks when the lineup and payment terms are available. How many Alberta acts are selected, and how much will each act receive after travel and other costs? The organizer's criteria leave the selection mechanism for Alberta's projected share and any Commission role unspecified.",
+      sourceIds: ["breakout-west-2027-showcase-terms-dec1", "alberta-breakout-west-bid-funding-nov25"]
+    },
     {
       date: "November 30, 2026",
       label: "Municipal music funding",
