@@ -1,10 +1,28 @@
 window.AMW_DATA_UPDATES = {
   meta: {
-    version: "1.6.73",
-    lastUpdated: "December 1, 2026",
-    currentFinding: "BreakOut West sets a December 9 opening for 2027 Edmonton showcase applications and promises selected acts an honorarium of an undisclosed amount."
+    version: "1.6.74",
+    lastUpdated: "December 2, 2026",
+    currentFinding: "The AFA's two most recent annual reports show that individual music project awards fell from 140 to 115 while eligible applications rose from 397 to 425 before the Action Plan launched."
   },
   sources: [
+    {
+      id: "afa-annual-report-2025-26-nov26",
+      title: "Alberta Foundation for the Arts 2025–26 Annual Report",
+      publisher: "Alberta Foundation for the Arts",
+      type: "Annual report and grant award totals",
+      date: "Released November 26, 2026. Accessed December 2, 2026.",
+      url: "https://affta.ab.ca/sites/default/files/2026-11/2025-26%20AFA%20Annual%20Report%20Web_0.pdf#page=10",
+      note: "Page 10 lists $1,346,671.76 awarded in the individual music category across 115 grants and 425 eligible applications. Page 3 puts the overall 2025–26 AFA allocation at $34.6 million, following a $4.5 million increase for the agency across all arts disciplines."
+    },
+    {
+      id: "afa-annual-report-2024-25-dec2",
+      title: "Alberta Foundation for the Arts 2024–25 Annual Report",
+      publisher: "Alberta Foundation for the Arts",
+      type: "Annual report and prior-year grant award totals",
+      date: "2024–25 reporting year. Accessed December 2, 2026.",
+      url: "https://affta.ab.ca/sites/default/files/2025-12/2024-25%20AFA%20Annual%20Report.pdf#page=10",
+      note: "Page 10 lists $1,387,528.84 awarded in the individual music category across 140 grants and 397 eligible applications. The same page identifies Budget 2024 as the source of a commitment to increase funding to the AFA by $4.5 million per year."
+    },
     {
       id: "breakout-west-2027-showcase-terms-dec1",
       title: "BreakOut West 2027 showcase submissions",
@@ -880,6 +898,14 @@ window.AMW_DATA_UPDATES = {
     }
   ],
   briefItems: [
+    {
+      date: "December 2, 2026",
+      label: "Direct artist funding baseline",
+      title: "AFA individual music grants fell as eligible applications rose",
+      summary: "The AFA reported 140 individual music project grants from 397 eligible applications in 2024–25 and 115 from 425 in 2025–26. The award rate fell from 35.3% to 27.1%, and the amount awarded fell by $40,857, to about $1.35 million.",
+      finding: "Both reporting years predate the April 30 Action Plan launch. The comparison gives the audit a benchmark for testing whether future funding expands access for individual applicants. Track eligible applications, awards and dollars alongside any new music programs. These figures cover one AFA grant category. The reports leave the reasons for the change and the total support across all music programs unverified.",
+      sourceIds: ["afa-annual-report-2025-26-nov26", "afa-annual-report-2024-25-dec2", "action-plan"]
+    },
     {
       date: "December 1, 2026",
       label: "Showcase access and artist pay",
