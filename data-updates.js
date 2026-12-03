@@ -1,10 +1,55 @@
 window.AMW_DATA_UPDATES = {
   meta: {
-    version: "1.6.74",
-    lastUpdated: "December 2, 2026",
-    currentFinding: "The AFA's two most recent annual reports show that individual music project awards fell from 140 to 115 while eligible applications rose from 397 to 425 before the Action Plan launched."
+    version: "1.6.75",
+    lastUpdated: "December 3, 2026",
+    currentFinding: "National Music Centre's new Wesley Hardisty feature adds a public record for one of three Indigenous recording bursary recipients, alongside its earlier account of Mountain Kree recording at Studio Bell."
   },
   sources: [
+    {
+      id: "nmc-ohsotokino-wesley-hardisty-dec2",
+      title: "OHSOTO’KINO: Wesley Hardisty on the Oral Tradition of Fiddle Music",
+      publisher: "National Music Centre / Amplify",
+      type: "Host-published feature and bursary recipient record",
+      date: "December 2, 2026. Accessed December 3, 2026.",
+      url: "https://amplify.nmc.ca/video/ohsotokino-wesley-hardisty-on-the-oral-tradition-of-fiddle-music/",
+      note: "The accompanying text identifies Dene fiddle player and composer Wesley Hardisty as one of three 2026 OHSOTO’KINO Recording Bursary recipients and credits TD Bank Group for supporting the initiative. The page documents the public feature. Hardisty's studio dates, finished recording and any commercial release remain unverified."
+    },
+    {
+      id: "nmc-ohsotokino-mountain-kree-jun11",
+      title: "OHSOTO’KINO: Mountain Kree on the Importance of the Drum and the Meaning of the Round Dance",
+      publisher: "National Music Centre / Amplify",
+      type: "Host account of a completed recording session",
+      date: "June 11, 2026. Accessed December 3, 2026.",
+      url: "https://amplify.nmc.ca/video/ohsotokino-mountain-kree-on-the-importance-of-the-drum-and-the-meaning-of-the-round-dance/",
+      note: "NMC says traditional powwow drum group Mountain Kree, from Maskwacis and Mountain Cree Camp in Alberta, recorded at Studio Bell through its 2026 OHSOTO’KINO Recording Bursary. The text describes it as the group's first professional recording. The release date, compensation and cost of the session remain unverified."
+    },
+    {
+      id: "afa-creative-credit-survey-dec2",
+      title: "Canada Creative Credit: Canadian Artists Economic Survey",
+      publisher: "Alberta Foundation for the Arts",
+      type: "Alberta arts agency consultation notice",
+      date: "December 2, 2026. Accessed December 3, 2026.",
+      url: "https://www.affta.ab.ca/news/canada-creative-credit-canadian-artists-economic-survey",
+      note: "AFA directs artists to the Canadian Heritage survey and encourages responses across disciplines, career stages and employment situations. The notice gives January 15, 2027 as the closing date."
+    },
+    {
+      id: "pch-creative-credit-consultation-nov27",
+      title: "Consultation on a new Canada Creative Credit",
+      publisher: "Canadian Heritage",
+      type: "Federal consultation and questionnaire",
+      date: "Launched November 27, 2026. Accessed December 3, 2026.",
+      url: "https://www.canada.ca/en/canadian-heritage/corporate/public-consultations/creative-credit.html",
+      note: "Canadian Heritage lists targeted roundtables and an online questionnaire for Canadian artists through January 15, 2027. It says details of the proposed credit will be announced in the Spring Economic Update 2027."
+    },
+    {
+      id: "pch-creative-credit-discussion-guide-dec1",
+      title: "Discussion Guide for Canada Creative Credit Roundtable",
+      publisher: "Canadian Heritage",
+      type: "Federal tax proposal and design questions",
+      date: "Page dated December 1, 2026. Accessed December 3, 2026.",
+      url: "https://www.canada.ca/en/canadian-heritage/corporate/public-consultations/creative-credit/discussion-guide.html",
+      note: "The guide describes a proposed non-refundable personal income tax credit that, combined with the federal basic personal amount, would provide tax relief on up to $45,000 in qualifying income. It seeks feedback on eligible work, the ways artists earn income, and barriers to access."
+    },
     {
       id: "afa-annual-report-2025-26-nov26",
       title: "Alberta Foundation for the Arts 2025–26 Annual Report",
@@ -898,6 +943,22 @@ window.AMW_DATA_UPDATES = {
     }
   ],
   briefItems: [
+    {
+      date: "December 3, 2026",
+      label: "Indigenous recording access",
+      title: "NMC publishes a new feature on recording bursary recipient Wesley Hardisty",
+      summary: "National Music Centre's December 2 feature names Dene fiddler and composer Wesley Hardisty as one of three OHSOTO’KINO Recording Bursary recipients in 2026. NMC previously reported that Alberta powwow drum group Mountain Kree recorded professionally for the first time at Calgary's Studio Bell through the same bursary.",
+      finding: "The records document a public feature and Mountain Kree's studio recording through a program NMC credits to TD Bank Group support. Follow-up measures include finished recordings and commercial releases, the value of studio access, and artist compensation. Any provincial funding or Music Commission role remains unverified.",
+      sourceIds: ["nmc-ohsotokino-wesley-hardisty-dec2", "nmc-ohsotokino-mountain-kree-jun11", "nmc-ohsotokino-cohort-sep3", "action-plan"]
+    },
+    {
+      date: "December 3, 2026",
+      label: "Federal artist income consultation",
+      title: "AFA directs artists to federal Creative Credit consultation",
+      summary: "AFA's December 2 notice points artists to Canadian Heritage's economic survey, open through January 15, 2027. The proposed federal non-refundable credit, combined with the basic personal amount, would provide tax relief on up to $45,000 in qualifying income.",
+      finding: "The consultation gives Alberta musicians a way to document how they earn income and what affects access to support. This is a federal proposal. When the final terms appear, check which music income qualifies and who can benefit, including artists with low or irregular earnings. Canadian Heritage expects details in the Spring Economic Update 2027.",
+      sourceIds: ["afa-creative-credit-survey-dec2", "pch-creative-credit-consultation-nov27", "pch-creative-credit-discussion-guide-dec1"]
+    },
     {
       date: "December 2, 2026",
       label: "Direct artist funding baseline",
