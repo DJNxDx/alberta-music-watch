@@ -1,10 +1,28 @@
 window.AMW_DATA_UPDATES = {
   meta: {
-    version: "1.6.75",
-    lastUpdated: "December 3, 2026",
-    currentFinding: "National Music Centre's new Wesley Hardisty feature adds a public record for one of three Indigenous recording bursary recipients, alongside its earlier account of Mountain Kree recording at Studio Bell."
+    version: "1.6.76",
+    lastUpdated: "December 4, 2026",
+    currentFinding: "Alberta's Bill 34 received Royal Assent on December 3. Its ticket-resale amendments require proclamation, and a commencement date remains unverified."
   },
   sources: [
+    {
+      id: "bill34-royal-assent-dec3",
+      title: "Bill 34: Royal Assent and commencement record",
+      publisher: "Legislative Assembly of Alberta",
+      type: "Legislative status record",
+      date: "Royal Assent December 3, 2026. Accessed December 4, 2026.",
+      url: "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?anchor=g12135&billinfoid=12135&legl=31&rx=282&session=2",
+      note: "The Assembly records Royal Assent outside a House sitting on December 3 for the Service Alberta and Red Tape Reduction Statutes Amendment Act, 2026 (SA 2026, c24). It lists commencement by proclamation with exceptions. Section 2(12) of the linked bill specifically requires proclamation for the Consumer Protection Act amendments, which include the resale provisions."
+    },
+    {
+      id: "alberta-proclamations-bill34-dec4",
+      title: "Alberta proclamations register",
+      publisher: "Government of Alberta",
+      type: "Official commencement notices",
+      date: "Accessed December 4, 2026.",
+      url: "https://www.alberta.ca/proclamations",
+      note: "The register explains how proclamation sets commencement for acts or their sections. The December 4 review found no listing bringing section 2 of the Service Alberta and Red Tape Reduction Statutes Amendment Act, 2026 into force."
+    },
     {
       id: "nmc-ohsotokino-wesley-hardisty-dec2",
       title: "OHSOTO’KINO: Wesley Hardisty on the Oral Tradition of Fiddle Music",
@@ -943,6 +961,14 @@ window.AMW_DATA_UPDATES = {
     }
   ],
   briefItems: [
+    {
+      date: "December 4, 2026",
+      label: "Ticket-resale implementation",
+      title: "Bill 34 receives Royal Assent",
+      summary: "Alberta's Legislative Assembly records Royal Assent on December 3 for Bill 34. Its ticket-resale provisions require secondary sellers and resale platforms to disclose the total price, including fees and taxes, once the amendments come into force.",
+      finding: "Section 2 requires proclamation. A commencement date and any new resale-markup cap remain unverified in the records reviewed. Track the promised stakeholder engagement, published regulations and enforcement before drawing conclusions about what concertgoers pay.",
+      sourceIds: ["bill34-royal-assent-dec3", "alberta-proclamations-bill34-dec4", "bill34-ticket-resale-text-nov20", "bill34-government-ticket-policy-nov20"]
+    },
     {
       date: "December 3, 2026",
       label: "Indigenous recording access",
