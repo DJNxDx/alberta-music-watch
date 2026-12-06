@@ -1,10 +1,37 @@
 window.AMW_DATA_UPDATES = {
   meta: {
-    version: "1.6.76",
-    lastUpdated: "December 4, 2026",
-    currentFinding: "Alberta's Bill 34 received Royal Assent on December 3. Its ticket-resale amendments require proclamation, and a commencement date remains unverified."
+    version: "1.6.77",
+    lastUpdated: "December 6, 2026",
+    currentFinding: "Alberta's lobbyist registry lists active filings on live-event ticketing or resale for Ticketmaster Canada, SeatGeek Canada and the NHL. Bill 34's ticket-resale commencement date remains unverified."
   },
   sources: [
+    {
+      id: "alberta-lobbyist-registry-seatgeek-dec6",
+      title: "SeatGeek Canada consultant lobbyist initial return (CL-15071-01)",
+      publisher: "Alberta Lobbyist Registry",
+      type: "Public consultant lobbyist registration",
+      date: "Filed June 8, 2026. Accessed December 6, 2026.",
+      url: "https://albertalobbyistregistry.ca/apex/f?p=171:936:0:::RIR:IR_ROWFILTER:CL-15071-01",
+      note: "Open the View link for the initial return. The active filing lists live-event ticket resale, consumer protection, competition enforcement and fraud prevention among the topics for engagement. It lists Service Alberta and Red Tape Reduction among the intended or actual government contacts."
+    },
+    {
+      id: "alberta-lobbyist-registry-ticketmaster-dec6",
+      title: "Ticketmaster Canada consultant lobbyist initial return (CL-15194-01)",
+      publisher: "Alberta Lobbyist Registry",
+      type: "Public consultant lobbyist registration",
+      date: "Filed August 15, 2026. Accessed December 6, 2026.",
+      url: "https://albertalobbyistregistry.ca/apex/f?p=171:936:0:::RIR:IR_ROWFILTER:CL-15194-01",
+      note: "Open the View link for the initial return. The active filing describes a purpose of discussing measures to protect consumers in live-event ticketing. It lists Service Alberta and Red Tape Reduction among the intended or actual government contacts."
+    },
+    {
+      id: "alberta-lobbyist-registry-nhl-dec6",
+      title: "National Hockey League consultant lobbyist initial return (CL-15335-01)",
+      publisher: "Alberta Lobbyist Registry",
+      type: "Public consultant lobbyist registration",
+      date: "Filed November 2, 2026. Accessed December 6, 2026.",
+      url: "https://albertalobbyistregistry.ca/apex/f?p=171:936:0:::RIR:IR_ROWFILTER:CL-15335-01",
+      note: "Open the View link for the initial return. The active filing lists consumer protections for resale event tickets and identifies the World Cup of Hockey 2028, Calgary Flames and Edmonton Oilers as examples of NHL interests. It lists Service Alberta and Red Tape Reduction among the intended or actual government contacts."
+    },
     {
       id: "bill34-royal-assent-dec3",
       title: "Bill 34: Royal Assent and commencement record",
@@ -961,6 +988,14 @@ window.AMW_DATA_UPDATES = {
     }
   ],
   briefItems: [
+    {
+      date: "December 6, 2026",
+      label: "Ticket-resale consultation",
+      title: "Three lobbyist filings cover live-event ticketing",
+      summary: "Three active Alberta lobbyist filings cover live-event ticketing or resale. SeatGeek Canada's June filing lists resale and consumer protection. Ticketmaster Canada's August filing lists consumer protection in live-event ticketing. The NHL's November filing lists resale protections and names the Calgary Flames and Edmonton Oilers among its interests.",
+      finding: "The filings describe lobbying objectives. Meetings, influence on Bill 34 and participation in the government's planned stakeholder engagement remain unverified. Watch for public consultation terms that show how independent venues, promoters, artists and concertgoers can participate. The ticket-resale amendments require proclamation.",
+      sourceIds: ["alberta-lobbyist-registry-seatgeek-dec6", "alberta-lobbyist-registry-ticketmaster-dec6", "alberta-lobbyist-registry-nhl-dec6", "bill34-government-ticket-policy-nov20", "bill34-royal-assent-dec3"]
+    },
     {
       date: "December 4, 2026",
       label: "Ticket-resale implementation",
