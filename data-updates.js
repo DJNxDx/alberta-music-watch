@@ -1,10 +1,28 @@
 window.AMW_DATA_UPDATES = {
   meta: {
-    version: "1.6.78",
+    version: "1.6.79",
     lastUpdated: "December 8, 2026",
-    currentFinding: "Alberta's Distinguished Artist Award rises from $30,000 to $50,000 per recipient in 2027. The cross-disciplinary award is open to music artists and is separate from the Music Action Plan."
+    currentFinding: "BreakOut West's 2027 showcase webpage and its linked PDF give different application dates and residency rules. Both list a $40 regular member fee, a $45 non-member fee and one honorarium per selected act, with no amount stated."
   },
   sources: [
+    {
+      id: "breakout-west-2027-showcase-web-dec8",
+      title: "BreakOut West 2027 showcase submissions: December 8 webpage",
+      publisher: "Western Canadian Music Alliance / BreakOut West",
+      type: "Organizer's showcase application webpage",
+      date: "Accessed December 8, 2026.",
+      url: "https://breakoutwest.ca/festival/showcase-submissions/",
+      note: "The page lists December 9 opening, January 20 as the end of early-bird pricing and February 10 as the deadline. It now lists regular fees of $40 for music industry association members and $45 for non-members. It describes one honorarium per selected act without stating the amount. The linked PDF differs on the timeline and residency rules."
+    },
+    {
+      id: "breakout-west-2027-showcase-pdf-dec8",
+      title: "Festival Submission Overview for BreakOut West 2027",
+      publisher: "Western Canadian Music Alliance / BreakOut West",
+      type: "Organizer's linked showcase guide",
+      date: "2027 showcase cycle. Accessed December 8, 2026.",
+      url: "https://breakoutwest.ca/wp-content/uploads/2026/12/2027-Festival-Submissions-Information.pdf#page=1",
+      note: "The linked 2027 guide lists December 2 opening, a January 14 early-bird cutoff and a February 2 deadline. It includes Nunavut and lists a different residency window than the webpage. The PDF agrees on regular fees and the offer of one honorarium per selected act, without stating the amount."
+    },
     {
       id: "afa-distinguished-artist-nominations-dec7",
       title: "Nominations open for the Lieutenant Governor of Alberta Distinguished Artist Award",
@@ -1024,6 +1042,14 @@ window.AMW_DATA_UPDATES = {
     }
   ],
   briefItems: [
+    {
+      date: "December 8, 2026",
+      label: "Showcase application access",
+      title: "BreakOut West publishes conflicting showcase deadlines",
+      summary: "BreakOut West's 2027 showcase webpage lists December 9 opening, a January 20 early-bird cutoff and a February 10 deadline. The linked 2027 PDF lists December 2, January 14 and February 2, respectively, and differs on residency rules. Both now list regular fees of $40 for music industry association members and $45 for non-members. The December 1 brief recorded the earlier $40.50 web price.",
+      finding: "The published materials do not establish which dates or residency terms the application portal will enforce. Applicants should confirm the terms with the organizer before paying rather than relying on the later deadline. Both documents still offer one honorarium per selected act without stating the amount. Track actual Alberta selections and what artists are paid.",
+      sourceIds: ["breakout-west-2027-showcase-web-dec8", "breakout-west-2027-showcase-pdf-dec8", "breakout-west-2027-showcase-terms-dec1", "alberta-breakout-west-bid-funding-nov25"]
+    },
     {
       date: "December 8, 2026",
       label: "Artist award and access",
