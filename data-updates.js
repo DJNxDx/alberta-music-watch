@@ -1,10 +1,46 @@
 window.AMW_DATA_UPDATES = {
   meta: {
-    version: "1.6.77",
-    lastUpdated: "December 6, 2026",
-    currentFinding: "Alberta's lobbyist registry lists active filings on live-event ticketing or resale for Ticketmaster Canada, SeatGeek Canada and the NHL. Bill 34's ticket-resale commencement date remains unverified."
+    version: "1.6.78",
+    lastUpdated: "December 8, 2026",
+    currentFinding: "Alberta's Distinguished Artist Award rises from $30,000 to $50,000 per recipient in 2027. The cross-disciplinary award is open to music artists and is separate from the Music Action Plan."
   },
   sources: [
+    {
+      id: "afa-distinguished-artist-nominations-dec7",
+      title: "Nominations open for the Lieutenant Governor of Alberta Distinguished Artist Award",
+      publisher: "Alberta Foundation for the Arts",
+      type: "Arts agency nomination notice",
+      date: "December 7, 2026. Accessed December 8, 2026.",
+      url: "https://www.affta.ab.ca/news/nominations-open-lieutenant-governor-alberta-distinguished-artist-award",
+      note: "AFA publicizes up to three awards of $50,000 each, open across arts disciplines, and a February 22, 2027 deadline. The notice directs nominators to the award foundation's rules. It does not identify the award as an AFA grant or a Music Action Plan initiative."
+    },
+    {
+      id: "lg-arts-awards-prize-increase-nov3",
+      title: "Distinguished Artist Award increases to $50,000",
+      publisher: "Lieutenant Governor of Alberta Arts Awards Foundation",
+      type: "Award foundation announcement",
+      date: "November 3, 2026. Accessed December 8, 2026.",
+      url: "https://artsawards.ca/distinguished-artist-award-increases-to-50000/",
+      note: "The foundation says its board raised the prize from $30,000 to $50,000 per recipient beginning in 2027. The announcement does not identify new Music Action Plan funding or guarantee a music award."
+    },
+    {
+      id: "lg-arts-awards-nomination-rules-dec8",
+      title: "Nominate a Distinguished Artist",
+      publisher: "Lieutenant Governor of Alberta Arts Awards Foundation",
+      type: "Nomination rules and adjudication process",
+      date: "2027 award cycle. Accessed December 8, 2026.",
+      url: "https://artsawards.ca/distinguished-artists/nominate-a-distinguished-artist-2/",
+      note: "The foundation gives a November 27, 2026 to February 22, 2027 nomination window. Banff Centre oversees arm's-length peer review. Individuals and organizations can nominate artists, but self-nominations, posthumous nominations and nominations by family members are excluded."
+    },
+    {
+      id: "lg-arts-awards-music-recipients-dec8",
+      title: "Distinguished Artist recipients",
+      publisher: "Lieutenant Governor of Alberta Arts Awards Foundation",
+      type: "Award recipient register",
+      date: "Accessed December 8, 2026.",
+      url: "https://artsawards.ca/distinguished-artists/distinguished-artist-recipients/",
+      note: "The register lists choral conductor Elaine Quilichini and musician Jens Lindemann among the 2025 recipients and classifies both under music. That establishes past access for music artists, not an earmark for the 2027 cycle."
+    },
     {
       id: "alberta-lobbyist-registry-seatgeek-dec6",
       title: "SeatGeek Canada consultant lobbyist initial return (CL-15071-01)",
@@ -988,6 +1024,14 @@ window.AMW_DATA_UPDATES = {
     }
   ],
   briefItems: [
+    {
+      date: "December 8, 2026",
+      label: "Artist award and access",
+      title: "Alberta's Distinguished Artist Award rises to $50,000",
+      summary: "The AFA's December 7 notice publicizes nominations through February 22, 2027 for up to three $50,000 Distinguished Artist Awards. The award foundation raised the amount from $30,000 per recipient. The award spans arts disciplines, and the foundation lists Elaine Quilichini and Jens Lindemann as 2025 music recipients.",
+      finding: "This is an established, cross-disciplinary prize for artistic achievement. It is separate from AFA project grants and should not count as new Music Action Plan funding. Banff Centre oversees arm's-length peer review, and artists need a nominator. Track who is selected in 2027 rather than assuming any share is reserved for music.",
+      sourceIds: ["afa-distinguished-artist-nominations-dec7", "lg-arts-awards-prize-increase-nov3", "lg-arts-awards-nomination-rules-dec8", "lg-arts-awards-music-recipients-dec8"]
+    },
     {
       date: "December 6, 2026",
       label: "Ticket-resale consultation",
