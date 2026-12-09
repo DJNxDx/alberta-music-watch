@@ -1,10 +1,37 @@
 window.AMW_DATA_UPDATES = {
   meta: {
-    version: "1.6.79",
-    lastUpdated: "December 8, 2026",
-    currentFinding: "BreakOut West's 2027 showcase webpage and its linked PDF give different application dates and residency rules. Both list a $40 regular member fee, a $45 non-member fee and one honorarium per selected act, with no amount stated."
+    version: "1.6.80",
+    lastUpdated: "December 9, 2026",
+    currentFinding: "Bird Creatives plans nine free World Juniors music events featuring 19 Alberta acts. Hockey Canada names the Alberta Music Commission as a partner for the Fan Fest concerts. Artist fees and the Commission's contribution remain undisclosed in the event listings."
   },
   sources: [
+    {
+      id: "bird-world-juniors-tailgate-dec9",
+      title: "Edmonton AMPLIFIED: World Juniors Tailgate Concert Series",
+      publisher: "Bird Creatives / Edmonton AMPLIFIED",
+      type: "Organizer programming and access notice",
+      date: "Undated notice. Accessed December 9, 2026.",
+      url: "https://www.birdcreatives.com/edmonton-amplified",
+      note: "Bird Creatives lists 19 Alberta acts across nine free Edmonton events from December 27 to January 5. It lists all-ages concerts at ICE District Plaza, an 18+ show at The Druid on December 30 and an RSVP requirement for the January 3 event at Strathcona Community League."
+    },
+    {
+      id: "hockey-canada-world-juniors-fan-fest-dec9",
+      title: "World Juniors 2027 Fan Fest and Molson Ice Barn",
+      publisher: "Hockey Canada",
+      type: "Tournament organizer event notice",
+      date: "Undated notice. Accessed December 9, 2026.",
+      url: "https://hockeycanada.azurewebsites.net/en-ca/team-canada/men/junior/2026-27/fans/fan-fest",
+      note: "Hockey Canada names Explore Edmonton, the City of Edmonton and the Alberta Music Commission as partners for the outdoor Fan Fest concert series. It describes the Edmonton Fan Fest as free and open to people without a game ticket. The page gives no artist fees or partner contribution amounts."
+    },
+    {
+      id: "alberta-music-year-end-access-dec9",
+      title: "Alberta Music Year-End Celebration: membership and invitation terms",
+      publisher: "Alberta Music",
+      type: "Organizer event access notice",
+      date: "November 18, 2026 notice. Access terms verified December 9, 2026.",
+      url: "https://www.albertamusic.org/2026/11/alberta-music-year-end-celebration/",
+      note: "The notice limits attendance to members and invited guests and requires an RSVP for free admission. The Edmonton gathering is listed as all ages and presented with Edmonton AMPLIFIED."
+    },
     {
       id: "breakout-west-2027-showcase-web-dec8",
       title: "BreakOut West 2027 showcase submissions: December 8 webpage",
@@ -1042,6 +1069,22 @@ window.AMW_DATA_UPDATES = {
     }
   ],
   briefItems: [
+    {
+      date: "December 9, 2026",
+      label: "Commission partnership and concert access",
+      title: "Edmonton AMPLIFIED plans nine free World Juniors music events",
+      summary: "Bird Creatives lists 19 acts from across Alberta for nine free Edmonton events from December 27 to January 5. The schedule includes all-ages Fan Fest concerts at ICE District Plaza, an 18+ show at The Druid on December 30 and a January 3 event at Strathcona Community League that requires an RSVP.",
+      finding: "Hockey Canada names the Commission, the City of Edmonton and Explore Edmonton as partners for the outdoor Fan Fest concerts. Follow up on which shows took place, what artists were paid and what each partner contributed.",
+      sourceIds: ["bird-world-juniors-tailgate-dec9", "hockey-canada-world-juniors-fan-fest-dec9", "commission-page"]
+    },
+    {
+      date: "December 9, 2026",
+      label: "Partner event access",
+      title: "Alberta Music limits Edmonton year-end gathering to members and invited guests",
+      summary: "Alberta Music lists its December 9 gathering at ArtsHab Ortona as free, all ages and open to members and invited guests who RSVP. Edmonton AMPLIFIED also lists the membership or invitation requirement.",
+      finding: "The November 19 brief recorded the free admission, age and RSVP terms. Include the membership or invitation requirement when assessing public access to partner programming. Attendance and event-specific Commission support remain unverified.",
+      sourceIds: ["alberta-music-year-end-access-dec9", "bird-world-juniors-tailgate-dec9", "alberta-music-amplified-year-end-nov18"]
+    },
     {
       date: "December 8, 2026",
       label: "Showcase application access",
