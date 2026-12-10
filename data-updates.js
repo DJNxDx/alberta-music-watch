@@ -1,10 +1,37 @@
 window.AMW_DATA_UPDATES = {
   meta: {
-    version: "1.6.80",
-    lastUpdated: "December 9, 2026",
-    currentFinding: "Bird Creatives plans nine free World Juniors music events featuring 19 Alberta acts. Hockey Canada names the Alberta Music Commission as a partner for the Fan Fest concerts. Artist fees and the Commission's contribution remain undisclosed in the event listings."
+    version: "1.6.81",
+    lastUpdated: "December 10, 2026",
+    currentFinding: "Alberta's redevelopment plan for the former Royal Alberta Museum includes performing arts space. The province announced a $10 million preservation grant for the wider project. Venue terms and any Music Action Plan role remain unverified."
   },
   sources: [
+    {
+      id: "alberta-former-ram-redevelopment-dec9",
+      title: "A new chapter for the former Royal Alberta Museum",
+      publisher: "Government of Alberta",
+      type: "Provincial redevelopment and funding announcement",
+      date: "December 9, 2026. Accessed December 10, 2026.",
+      url: "https://www.alberta.ca/release.cfm?xID=982638F88D8F7-A642-5302-04BB9753A6C0DB7B",
+      note: "Alberta reports a redevelopment lease agreement with Beljan Development and a planned $10 million preservation grant for the site. Beljan and its partners expect to invest $50 million. The selected proposal includes performing arts space and opportunities for Indigenous cultural programming and names the Métis Settlements Development Corporation in the project partnership. The release does not specify a music budget, opening date or Music Commission role."
+    },
+    {
+      id: "creative-bc-breakout-west-call-dec9",
+      title: "Call for Entries: BreakOut West 2027",
+      publisher: "Creative BC",
+      type: "Sector agency notice to applicants",
+      date: "December 9, 2026. Accessed December 10, 2026.",
+      url: "https://creativebc.com/2026/12/call-for-entries-breakout-west-2027/",
+      note: "Creative BC lists a January 14 early-bird cutoff and February 2 application deadline, matching the organizer's PDF. Its notice directs applicants to the BreakOut West webpage, which lists later dates. The notice does not establish which deadlines the submission portal enforces."
+    },
+    {
+      id: "breakout-west-2027-showcase-web-dec10",
+      title: "BreakOut West 2027 showcase submissions: open call and export criteria",
+      publisher: "Western Canadian Music Alliance / BreakOut West",
+      type: "Organizer's live showcase application webpage",
+      date: "Accessed December 10, 2026.",
+      url: "https://breakoutwest.ca/festival/showcase-submissions/",
+      note: "The organizer says the call is open and retains the January 20 early-bird cutoff and February 10 application deadline. The webpage now spells out the FACTOR export-readiness criteria and says applicants should meet at least two. The page still offers one honorarium per selected act without naming the amount."
+    },
     {
       id: "bird-world-juniors-tailgate-dec9",
       title: "Edmonton AMPLIFIED: World Juniors Tailgate Concert Series",
@@ -1069,6 +1096,22 @@ window.AMW_DATA_UPDATES = {
     }
   ],
   briefItems: [
+    {
+      date: "December 10, 2026",
+      label: "Venue infrastructure and Indigenous partnership",
+      title: "Old Royal Alberta Museum plan includes performing arts space",
+      summary: "Alberta says it accepted a redevelopment proposal and entered into a lease agreement with Beljan Development for the former museum in Edmonton. The proposal includes performing arts space and opportunities for Indigenous cultural programming. The project team includes the Métis Settlements Development Corporation.",
+      finding: "The province announced a planned $10 million grant to preserve the site. Beljan and its partners expect to invest $50 million in the wider project. Neither amount is a disclosed music-venue allocation. Track the venue operator, booking and affordability terms, and the Indigenous partner's decision-making role. A Music Action Plan or Commission role remains unverified.",
+      sourceIds: ["alberta-former-ram-redevelopment-dec9"]
+    },
+    {
+      date: "December 10, 2026",
+      label: "Showcase application access",
+      title: "Creative BC repeats the earlier BreakOut West showcase deadline",
+      summary: "Creative BC's December 9 call lists January 14 for early-bird pricing and February 2 for submissions, matching the organizer's PDF. It links to the organizer's webpage, which lists January 20 and February 10 and now spells out the export-readiness criteria.",
+      finding: "The conflicting dates are reaching applicants through different public notices. The new call does not settle which dates or residency terms the submission portal enforces. Applicants should confirm both with the organizer before paying rather than relying on the later date. Track Alberta selection and the still-unpriced honorarium.",
+      sourceIds: ["creative-bc-breakout-west-call-dec9", "breakout-west-2027-showcase-web-dec10", "breakout-west-2027-showcase-pdf-dec8", "alberta-breakout-west-bid-funding-nov25"]
+    },
     {
       date: "December 9, 2026",
       label: "Commission partnership and concert access",
