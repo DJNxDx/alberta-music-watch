@@ -1,10 +1,37 @@
 window.AMW_DATA_UPDATES = {
   meta: {
-    version: "1.6.81",
-    lastUpdated: "December 10, 2026",
-    currentFinding: "Alberta's redevelopment plan for the former Royal Alberta Museum includes performing arts space. The province announced a $10 million preservation grant for the wider project. Venue terms and any Music Action Plan role remain unverified."
+    version: "1.6.82",
+    lastUpdated: "December 11, 2026",
+    currentFinding: "The Red Deer Arts Council confirms it is winding down at year-end. A 2027 presenter and funding for the free Ross Street Patio concert series remain unverified."
   },
   sources: [
+    {
+      id: "red-deer-arts-council-winddown-dec11",
+      title: "Red Deer Arts Council year-end wind-down notice",
+      publisher: "Red Deer Arts Council",
+      type: "Organization's public notice",
+      date: "Undated notice. Accessed December 11, 2026.",
+      url: "https://www.reddeerartscouncil.ca/",
+      note: "The council says the organization is winding down at the close of 2026. Its current notice does not identify a successor for its music programming."
+    },
+    {
+      id: "red-deer-arts-council-board-report-nov12",
+      title: "Funding challenges force Red Deer Arts Council to close after 52 years",
+      publisher: "CentralAlbertaOnline",
+      type: "Dated local reporting on the board's statement",
+      date: "November 12, 2026. Accessed December 11, 2026.",
+      url: "https://www.centralalbertaonline.com/articles/funding-challenges-force-red-deer-arts-council-to-close-after-52-years",
+      note: "Local reporting attributes the wind-down to rising costs and insufficient, uncertain funding, citing the board. It reports that the board was seeking organizations to carry on some programs and that the council took over presentation of the Ross Street Patio series in 2026."
+    },
+    {
+      id: "tourism-red-deer-ross-street-patio-sep2",
+      title: "Ross Street Patio Concert Series: September 2 listing",
+      publisher: "Tourism Red Deer",
+      type: "Dated visitor calendar listing",
+      date: "September 2, 2026 event. Accessed December 11, 2026.",
+      url: "https://visitreddeer.com/event/ross-street-patio-concert-series-31/",
+      note: "Tourism Red Deer identifies the Red Deer Arts Council in its September 2 listing and describes the recurring Ross Street Patio concerts as free. The listing verifies advertised programming, not completed performances or artist compensation."
+    },
     {
       id: "alberta-former-ram-redevelopment-dec9",
       title: "A new chapter for the former Royal Alberta Museum",
@@ -1096,6 +1123,14 @@ window.AMW_DATA_UPDATES = {
     }
   ],
   briefItems: [
+    {
+      date: "December 11, 2026",
+      label: "Local presenter continuity and concert access",
+      title: "Red Deer Arts Council winds down; 2027 concert presenter unverified",
+      summary: "The Red Deer Arts Council's current notice confirms it is winding down at the close of 2026, following a November announcement reported by local media. Tourism Red Deer's September listing identifies the council and describes the recurring Ross Street Patio concerts as free.",
+      finding: "The wind-down raises a specific question for music access outside Edmonton and Calgary: who, if anyone, will present the series in 2027, with what funding, artist fees and admission terms? The records do not establish that the series is cancelled or that the Music Commission or Action Plan had a role in the wind-down.",
+      sourceIds: ["red-deer-arts-council-winddown-dec11", "red-deer-arts-council-board-report-nov12", "tourism-red-deer-ross-street-patio-sep2", "action-plan"]
+    },
     {
       date: "December 10, 2026",
       label: "Venue infrastructure and Indigenous partnership",
