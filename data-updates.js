@@ -1,10 +1,28 @@
 window.AMW_DATA_UPDATES = {
   meta: {
-    version: "1.6.82",
-    lastUpdated: "December 11, 2026",
-    currentFinding: "The Red Deer Arts Council confirms it is winding down at year-end. A 2027 presenter and funding for the free Ross Street Patio concert series remain unverified."
+    version: "1.6.83",
+    lastUpdated: "December 12, 2026",
+    currentFinding: "Alberta lists a 99-year lease and a proposed 2027 start for the former Royal Alberta Museum redevelopment. Public booking and operating terms for the planned arts venues remain unverified."
   },
   sources: [
+    {
+      id: "alberta-major-projects-former-ram-dec12",
+      title: "Former Royal Alberta Museum Redevelopment",
+      publisher: "Government of Alberta / Alberta Major Projects",
+      type: "Provincial infrastructure project listing",
+      date: "Accessed December 12, 2026.",
+      url: "https://majorprojects.alberta.ca/details/Former-Royal-Alberta-Museum-Redevelopment/12294",
+      note: "The inventory identifies Beljan Development as the lead under a 99-year lease, gives a 2027 project start and marks the project as proposed. It lists arts venues among several planned uses and gives no date for their opening."
+    },
+    {
+      id: "taproot-former-ram-operating-costs-dec11",
+      title: "Business Roundup: former Royal Alberta Museum lease and operating costs",
+      publisher: "Taproot Edmonton",
+      type: "Dated local reporting on the redevelopment",
+      date: "December 11, 2026. Accessed December 12, 2026.",
+      url: "https://edmonton.taproot.news/roundups/business/2026/12/11",
+      note: "Taproot reports that Beljan will be responsible for ongoing operating and maintenance costs at the site. The report does not name a separate operator for the arts venues or disclose booking terms."
+    },
     {
       id: "red-deer-arts-council-winddown-dec11",
       title: "Red Deer Arts Council year-end wind-down notice",
@@ -1123,6 +1141,14 @@ window.AMW_DATA_UPDATES = {
     }
   ],
   briefItems: [
+    {
+      date: "December 12, 2026",
+      label: "Venue lease and public access",
+      title: "Alberta lists a 99-year lease for the former museum redevelopment",
+      summary: "Alberta's Major Projects inventory lists Beljan Development as the lead under a 99-year lease and gives a proposed 2027 start for the Edmonton redevelopment. Taproot Edmonton reports that Beljan will cover ongoing operating and maintenance costs for the site.",
+      finding: "The schedule gives a project start only. The planned arts venues still have no verified opening date or named operator. Check whether the lease or a separate venue agreement sets public booking rules, affordable rates and programming authority, including the role of the Métis Settlements Development Corporation.",
+      sourceIds: ["alberta-major-projects-former-ram-dec12", "taproot-former-ram-operating-costs-dec11", "alberta-former-ram-redevelopment-dec9"]
+    },
     {
       date: "December 11, 2026",
       label: "Local presenter continuity and concert access",
