@@ -1,10 +1,19 @@
 window.AMW_DATA_UPDATES = {
   meta: {
-    version: "1.6.83",
-    lastUpdated: "December 12, 2026",
-    currentFinding: "Alberta lists a 99-year lease and a proposed 2027 start for the former Royal Alberta Museum redevelopment. Public booking and operating terms for the planned arts venues remain unverified."
+    version: "1.6.84",
+    lastUpdated: "December 13, 2026",
+    currentFinding: "Edmonton AMPLIFIED welcomes non-members to the free January 3 World Juniors concert in Strathcona. The public notices differ on whether an RSVP is required."
   },
   sources: [
+    {
+      id: "edmonton-amplified-strathcona-rsvp-dec13",
+      title: "World Juniors Tailgate Concert Series: Live @ Strathcona Community League",
+      publisher: "Edmonton AMPLIFIED / Eventbrite",
+      type: "Organizer registration page and performance schedule",
+      date: "Event scheduled for January 3, 2027. Accessed December 13, 2026.",
+      url: "https://www.eventbrite.com/e/world-juniors-tailgate-concert-series-live-strathcona-community-league-tickets-2006225920735",
+      note: "The listing welcomes members and non-members of all ages, encourages advance RSVPs and schedules KylaRae, DAZSH-1 and Angela Begin from 2 to 5 p.m. It gives December 26 as the series start, while Bird Creatives lists performances from December 27."
+    },
     {
       id: "alberta-major-projects-former-ram-dec12",
       title: "Former Royal Alberta Museum Redevelopment",
@@ -1141,6 +1150,14 @@ window.AMW_DATA_UPDATES = {
     }
   ],
   briefItems: [
+    {
+      date: "December 13, 2026",
+      label: "World Juniors concert access",
+      title: "January 3 Strathcona concert notices differ on RSVPs",
+      summary: "Edmonton AMPLIFIED lists a free, all-ages concert at Strathcona Centre Community League in Edmonton on January 3, 2027. Its registration page welcomes non-members and encourages advance RSVPs. Bird Creatives says an RSVP is required.",
+      finding: "The December 9 brief followed Bird Creatives' wording. The registration page leaves walk-in admission unclear. Check whether people without an RSVP can attend and whether capacity limits apply.",
+      sourceIds: ["edmonton-amplified-strathcona-rsvp-dec13", "bird-world-juniors-tailgate-dec9"]
+    },
     {
       date: "December 12, 2026",
       label: "Venue lease and public access",
