@@ -1,10 +1,28 @@
 window.AMW_DATA_UPDATES = {
   meta: {
-    version: "1.6.84",
-    lastUpdated: "December 13, 2026",
-    currentFinding: "Edmonton AMPLIFIED welcomes non-members to the free January 3 World Juniors concert in Strathcona. The public notices differ on whether an RSVP is required."
+    version: "1.6.85",
+    lastUpdated: "December 14, 2026",
+    currentFinding: "In 2025, Tanya Fir said her department would choose the Music Commissioner if the role went ahead. The 2026 appointment announcement does not identify who assessed candidates or how."
   },
   sources: [
+    {
+      id: "assembly-estimates-hiring-mar19-2025",
+      title: "Arts, Culture and Status of Women estimates, pages EF-338–339",
+      publisher: "Legislative Assembly of Alberta",
+      type: "Legislative record",
+      date: "March 19, 2025. Accessed December 14, 2026.",
+      url: "https://docs.assembly.ab.ca/LADDAR_files/docs/committees/ef/legislature_31/session_1/20250319_1015_01_ef.pdf#page=10",
+      note: "Joe Ceci asked whether recruitment would be open. Tanya Fir said she would look to her department to choose the commissioner if the plan included the role. She said she had no role as minister in hiring staff."
+    },
+    {
+      id: "assembly-hansard-recruitment-oct30-2025",
+      title: "Alberta Hansard, Arts and Culture Industry Support, page 128",
+      publisher: "Legislative Assembly of Alberta",
+      type: "Legislative record",
+      date: "October 30, 2025. Accessed December 14, 2026.",
+      url: "https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20251030_1330_01_han.pdf#page=14",
+      note: "Ceci asked when Alberta would have a commissioner and sought an assurance of open recruitment. Fir said work on the position continued and discussed music funding. She gave no hiring date or recruitment procedure in this exchange."
+    },
     {
       id: "edmonton-amplified-strathcona-rsvp-dec13",
       title: "World Juniors Tailgate Concert Series: Live @ Strathcona Community League",
@@ -1150,6 +1168,14 @@ window.AMW_DATA_UPDATES = {
     }
   ],
   briefItems: [
+    {
+      date: "December 14, 2026",
+      label: "Commissioner hiring history",
+      title: "Ceci asked twice about open recruitment in 2025",
+      summary: "At March 2025 budget hearings, Joe Ceci asked whether Alberta would recruit its Music Commissioner openly. Tanya Fir said she would look to her department to make the choice if the role went ahead and that she had no role in staff hiring. Ceci raised the question again in October.",
+      finding: "Alberta posted the job publicly in May 2026 and announced Jennifer Venance's appointment in August. The job profile lists experience with provincial government and in music or economic development. The announcement does not say who assessed candidates or how they weighed that experience.",
+      sourceIds: ["assembly-estimates-hiring-mar19-2025", "assembly-hansard-recruitment-oct30-2025", "job-posting", "job-profile", "alberta-music-commissioner-venance-aug24"]
+    },
     {
       date: "December 13, 2026",
       label: "World Juniors concert access",
