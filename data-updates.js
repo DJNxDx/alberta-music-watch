@@ -1,10 +1,28 @@
 window.AMW_DATA_UPDATES = {
   meta: {
-    version: "1.6.85",
-    lastUpdated: "December 14, 2026",
-    currentFinding: "In 2025, Tanya Fir said her department would choose the Music Commissioner if the role went ahead. The 2026 appointment announcement does not identify who assessed candidates or how."
+    version: "1.6.86",
+    lastUpdated: "December 16, 2026",
+    currentFinding: "Music Canada reports lobbying Alberta's arts ministry on Status of the Artist policy. Neither its June nor its December filing names the Music Commission or the Action Plan."
   },
   sources: [
+    {
+      id: "music-canada-lobbying-dec14",
+      title: "Music Canada semi-annual renewal (OL-11552-21)",
+      publisher: "Alberta Lobbyist Registry",
+      type: "Organization lobbyist registration",
+      date: "Filed December 14, 2026. Accessed December 16, 2026.",
+      url: "https://albertalobbyistregistry.ca/apex/f?p=171:936:0:::RIR:IR_ROWFILTER:OL-11552-21",
+      note: "Page 3 identifies the Canadian record companies of Sony, Universal and Warner as members. Pages 4 and 5 name Arts, Culture and Status of Women and distinguish past lobbying on Status of the Artist policy from planned lobbying on legislation."
+    },
+    {
+      id: "music-canada-lobbying-jun9",
+      title: "Music Canada semi-annual renewal (OL-11552-20)",
+      publisher: "Alberta Lobbyist Registry",
+      type: "Archived organization lobbyist registration",
+      date: "Filed June 9, 2026. Accessed December 16, 2026.",
+      url: "https://albertalobbyistregistry.ca/apex/f?p=171:936:0:::RIR:IR_ROWFILTER:OL-11552-20",
+      note: "Pages 4 and 5 use the same policy and legislation descriptions as the December renewal. Both filings describe raising awareness of artists' value and music's economic impact in communities."
+    },
     {
       id: "assembly-estimates-hiring-mar19-2025",
       title: "Arts, Culture and Status of Women estimates, pages EF-338–339",
@@ -1168,6 +1186,14 @@ window.AMW_DATA_UPDATES = {
     }
   ],
   briefItems: [
+    {
+      date: "December 16, 2026",
+      label: "Industry representation",
+      title: "Music Canada reports lobbying Alberta on Status of the Artist policy",
+      summary: "Music Canada represents the Canadian record companies of Sony, Universal and Warner. In both June and December, it reported lobbying Alberta's arts ministry on Status of the Artist policy in the previous six months and listed legislation on the same subject for the next six months.",
+      finding: "Neither filing names the Music Commission or the Action Plan. The Commission lists industry representation and advocacy among its goals. Will it publish who it consulted, including independent artists and labels, and how their advice shaped its decisions?",
+      sourceIds: ["music-canada-lobbying-dec14", "music-canada-lobbying-jun9", "commission-page"]
+    },
     {
       date: "December 14, 2026",
       label: "Commissioner hiring history",
