@@ -1,10 +1,46 @@
 window.AMW_DATA_UPDATES = {
   meta: {
-    version: "1.6.86",
-    lastUpdated: "December 16, 2026",
-    currentFinding: "Music Canada reports lobbying Alberta's arts ministry on Status of the Artist policy. Neither its June nor its December filing names the Music Commission or the Action Plan."
+    version: "1.6.87",
+    lastUpdated: "December 17, 2026",
+    currentFinding: "Alberta committed $5 million to the 2027 World Juniors. Its announcement lists nine free concerts but gives no concert budget or artist fees."
   },
   sources: [
+    {
+      id: "alberta-world-juniors-dec16",
+      title: "Hockey’s next generation hits Alberta ice",
+      publisher: "Government of Alberta",
+      type: "Provincial announcement",
+      date: "December 16, 2026. Accessed December 17, 2026.",
+      url: "https://www.alberta.ca/release.cfm?xID=98297055322C0-E9A8-A51A-B9D0BFD619F5B9DD",
+      note: "Alberta describes nine free Tailgate Concert Series events featuring 19 artists. It says its February 2024 commitment of $11 million to Hockey Canada included $5 million for the 2027 World Juniors and $6 million for a series of international hockey events."
+    },
+    {
+      id: "alberta-music-breakout-west-dec16",
+      title: "BreakOut West 2027 – Festival Submissions NOW OPEN!",
+      publisher: "Alberta Music",
+      type: "Showcase application notice",
+      date: "December 16, 2026. Accessed December 17, 2026.",
+      url: "https://www.albertamusic.org/2026/12/breakout-west-2027-festival-submissions-now-open/",
+      note: "Alberta Music includes Nunavut in the call for Edmonton showcases and lists January 20 for early pricing and February 10 for submissions. It links to the organizer's application guidance."
+    },
+    {
+      id: "alberta-music-kdays-dec16",
+      title: "KDays Music Fest Applications NOW OPEN!",
+      publisher: "Alberta Music",
+      type: "Artist call",
+      date: "December 16, 2026. Accessed December 17, 2026.",
+      url: "https://www.albertamusic.org/2026/12/kdays-music-fest-applications-now-open/",
+      note: "Alberta Music invites Alberta artists to apply by March 1, 2027, for Main Stage opening slots and CKUA Stage performances. It encourages unsuccessful applicants from the previous round to reapply."
+    },
+    {
+      id: "kdays-2027-application-dec17",
+      title: "KDays 2027 – Entertainment Application",
+      publisher: "KDays",
+      type: "Artist application form",
+      date: "2027 application cycle. Accessed December 17, 2026.",
+      url: "https://forms.k-days.com/northlands1/form/KDays2027EntertainmentApplication/formperma/Wgr1UdQGZsUxVW18KdhBKVXJZgXSvxb7_dYUAYbI5H4",
+      note: "The form linked by Alberta Music requires a typical appearance fee in Canadian dollars and a membership declaration. It explicitly allows non-members to apply."
+    },
     {
       id: "music-canada-lobbying-dec14",
       title: "Music Canada semi-annual renewal (OL-11552-21)",
@@ -1186,6 +1222,30 @@ window.AMW_DATA_UPDATES = {
     }
   ],
   briefItems: [
+    {
+      date: "December 17, 2026",
+      label: "World Juniors funding",
+      title: "Alberta identifies $5 million for the World Juniors but no concert budget",
+      summary: "Alberta says it committed $5 million to Hockey Canada for the 2027 championship in February 2024. Its December 16 announcement also lists nine free music events featuring 19 artists. Hockey Canada names the Alberta Music Commission as a partner for the outdoor Fan Fest concerts in Edmonton.",
+      finding: "The announcement gives no breakdown of the $5 million. Did any of it fund the concerts? Track each partner’s contribution separately from the fees artists receive.",
+      sourceIds: ["alberta-world-juniors-dec16", "hockey-canada-world-juniors-fan-fest-dec9", "bird-world-juniors-tailgate-dec9"]
+    },
+    {
+      date: "December 17, 2026",
+      label: "Showcase eligibility",
+      title: "Alberta Music includes Nunavut and lists the later BreakOut West deadlines",
+      summary: "Alberta Music lists January 20, 2027, for early pricing and February 10 for submissions, matching the organizer's website. The organizer's PDF and Creative BC list January 14 and February 2. The PDF includes Nunavut, which the website's residency list omits.",
+      finding: "The notice leaves the discrepancy unresolved. Applicants should confirm the deadlines and residency rules with BreakOut West before paying the entry fee.",
+      sourceIds: ["alberta-music-breakout-west-dec16", "breakout-west-2027-showcase-web-dec10", "breakout-west-2027-showcase-pdf-dec8", "creative-bc-breakout-west-call-dec9"]
+    },
+    {
+      date: "December 17, 2026",
+      label: "Festival access and artist pay",
+      title: "KDays asks for artist rates and allows non-members to apply",
+      summary: "Alberta artists can apply by March 1, 2027 to open for Main Stage headliners or play the CKUA Stage. The KDays form asks whether applicants belong to Alberta Music and says membership is optional. It requires acts to quote their typical appearance fee in Canadian dollars.",
+      finding: "The form gives no guaranteed rate. How many members and non-members applied and secured bookings on each stage? Comparing quoted fees with payments would show whether artists received their usual rates.",
+      sourceIds: ["alberta-music-kdays-dec16", "kdays-2027-application-dec17", "alberta-music-kdays-july6"]
+    },
     {
       date: "December 16, 2026",
       label: "Industry representation",
