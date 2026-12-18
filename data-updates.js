@@ -1,10 +1,19 @@
 window.AMW_DATA_UPDATES = {
   meta: {
-    version: "1.6.87",
-    lastUpdated: "December 17, 2026",
-    currentFinding: "Alberta committed $5 million to the 2027 World Juniors. Its announcement lists nine free concerts but gives no concert budget or artist fees."
+    version: "1.6.88",
+    lastUpdated: "December 18, 2026",
+    currentFinding: "Hockey Canada lists five acts in Red Deer. It names the Alberta Music Commission as a partner for Edmonton’s outdoor concerts and gives no details of a Red Deer role."
   },
   sources: [
+    {
+      id: "hockey-alberta-world-juniors-dec9",
+      title: "Fan Fest and Molson Ice Barn brings World Juniors excitement to fans in Edmonton and Red Deer",
+      publisher: "Hockey Alberta",
+      type: "Event announcement",
+      date: "December 9, 2026. Accessed December 18, 2026.",
+      url: "https://www.hockeyalberta.ca/news/news-1/fan-fest-molson-ice-barn-brings-world-juniors-excitement-fans-edmonton-red-deer-2325/",
+      note: "Hockey Alberta names the Commission as a partner for the concerts at Edmonton’s ICE District Plaza. It describes Red Deer’s Molson Ice Barn separately as a free, all-ages watch party with live bands on select nights."
+    },
     {
       id: "alberta-world-juniors-dec16",
       title: "Hockey’s next generation hits Alberta ice",
@@ -172,9 +181,9 @@ window.AMW_DATA_UPDATES = {
       title: "World Juniors 2027 Fan Fest and Molson Ice Barn",
       publisher: "Hockey Canada",
       type: "Tournament organizer event notice",
-      date: "Undated notice. Accessed December 9, 2026.",
+      date: "Undated notice. Accessed December 9 and 18, 2026.",
       url: "https://hockeycanada.azurewebsites.net/en-ca/team-canada/men/junior/2026-27/fans/fan-fest",
-      note: "Hockey Canada names Explore Edmonton, the City of Edmonton and the Alberta Music Commission as partners for the outdoor Fan Fest concert series. It describes the Edmonton Fan Fest as free and open to people without a game ticket. The page gives no artist fees or partner contribution amounts."
+      note: "Hockey Canada names Explore Edmonton, the City of Edmonton and the Alberta Music Commission as partners for the outdoor Fan Fest concert series. It describes the Edmonton Fan Fest as free and open to people without a game ticket. As of December 18, the schedule names five acts for Red Deer’s Molson Ice Barn. The page gives no artist fees or partner contribution amounts."
     },
     {
       id: "alberta-music-year-end-access-dec9",
@@ -1222,6 +1231,14 @@ window.AMW_DATA_UPDATES = {
     }
   ],
   briefItems: [
+    {
+      date: "December 18, 2026",
+      label: "World Juniors concert bookings",
+      title: "Hockey Canada names five acts for Red Deer’s Molson Ice Barn",
+      summary: "Hockey Canada lists The Rusty Halligans on December 26, Fox Worthee on December 27, Memphis Mafia on December 29, See Alice on December 31 and Velvet Sons on January 2. All five shows are scheduled for 10 p.m. Admission is free without a game ticket.",
+      finding: "Bird Creatives places all nine Tailgate events in Edmonton. Hockey Canada and Hockey Alberta name the Commission as a partner for Edmonton’s outdoor concerts. Track the Red Deer shows separately. Who booked the acts? What artist fees, if any, did the organizers offer? Did the Commission contribute?",
+      sourceIds: ["hockey-canada-world-juniors-fan-fest-dec9", "hockey-alberta-world-juniors-dec9", "bird-world-juniors-tailgate-dec9"]
+    },
     {
       date: "December 17, 2026",
       label: "World Juniors funding",
