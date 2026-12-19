@@ -1,10 +1,28 @@
 window.AMW_DATA_UPDATES = {
   meta: {
-    version: "1.6.88",
-    lastUpdated: "December 18, 2026",
-    currentFinding: "Hockey Canada lists five acts in Red Deer. It names the Alberta Music Commission as a partner for Edmonton’s outdoor concerts and gives no details of a Red Deer role."
+    version: "1.6.89",
+    lastUpdated: "December 19, 2026",
+    currentFinding: "Alberta Music offered royalty training in 2023. Its new Calgary workshop gives artists a chance to check their own records. Will they recover any missed payments?"
   },
   sources: [
+    {
+      id: "alberta-music-royalty-workshop-dec18",
+      title: "Backstage Pass: Financial Literacy and Royalty Auditing Workshop",
+      publisher: "Alberta Music",
+      type: "Workshop announcement",
+      date: "December 18, 2026. Accessed December 19, 2026.",
+      url: "https://www.albertamusic.org/2026/12/backstage-pass-financial-literacy-and-royalty-auditing-workshop/",
+      note: "Alberta Music lists a morning financial literacy session and a hands-on royalty audit from 1 to 4 p.m. with Vel Omazic of Canada’s Music Incubator. It credits FACTOR, the Government of Alberta, Edmonton Arts Council and Calgary Arts Development for program support without specifying amounts or a Music Commission role."
+    },
+    {
+      id: "alberta-music-annual-report-2023-24",
+      title: "Alberta Music Annual Report 2023–2024",
+      publisher: "Alberta Music",
+      type: "Annual report",
+      date: "2023–24 reporting year. Accessed December 19, 2026.",
+      url: "https://www.albertamusic.org/wp-content/uploads/2024-Alberta-Music-Annual-Report.pdf#page=22",
+      note: "PDF pages 22–23 describe December 2023 sessions in Calgary and Edmonton on claiming royalties, plus individual consultations with Tim Hardy covering copyright, performing rights and royalties on master recordings."
+    },
     {
       id: "hockey-alberta-world-juniors-dec9",
       title: "Fan Fest and Molson Ice Barn brings World Juniors excitement to fans in Edmonton and Red Deer",
@@ -1231,6 +1249,14 @@ window.AMW_DATA_UPDATES = {
     }
   ],
   briefItems: [
+    {
+      date: "December 19, 2026",
+      label: "Artist income",
+      title: "Alberta Music offers a hands-on royalty audit in Calgary",
+      summary: "Alberta Music’s January 17 workshop at Calgary’s National Music Centre is open to all ages. Members attend free and non-members pay $10 at the door. Alberta Music credits provincial support for the program but gives no amount and names no role for the Music Commission.",
+      finding: "Alberta Music already offered royalty training and individual consultations in Calgary and Edmonton in 2023. What access, if any, has the Action Plan added since then? A follow-up could show how many participants corrected registrations and how much they recovered in missed royalties.",
+      sourceIds: ["alberta-music-royalty-workshop-dec18", "alberta-music-annual-report-2023-24", "action-plan-page"]
+    },
     {
       date: "December 18, 2026",
       label: "World Juniors concert bookings",
