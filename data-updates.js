@@ -1,10 +1,28 @@
 window.AMW_DATA_UPDATES = {
   meta: {
-    version: "1.6.89",
-    lastUpdated: "December 19, 2026",
-    currentFinding: "Alberta Music offered royalty training in 2023. Its new Calgary workshop gives artists a chance to check their own records. Will they recover any missed payments?"
+    version: "1.6.90",
+    lastUpdated: "December 20, 2026",
+    currentFinding: "How much did Alberta spend promoting music on Tanya Fir’s trip to Ireland and the UK? The October report gives only office-wide totals."
   },
   sources: [
+    {
+      id: "acsw-october-office-expenses-dec18",
+      title: "Minister’s Office Expenses, Arts, Culture and Status of Women, October 2026",
+      publisher: "Government of Alberta",
+      type: "Monthly expense report",
+      date: "Added to Open Alberta December 18, 2026. Accessed December 20, 2026.",
+      url: "https://open.alberta.ca/dataset/fce831a9-8c91-4982-be31-8da4229181db/resource/f895c8b3-ce84-4241-a1ae-1918487cbcb7/download/arts-culture-and-status-of-women-minister-office-expenses-2026-10.pdf",
+      note: "The monthly column shows −$760.75 for meals, accommodation and travel and $1,271.13 for goods, supplies, services and other expenses. The report gives no explanation for the negative entry and lists no individual trips."
+    },
+    {
+      id: "alberta-travel-disclosure-dec20",
+      title: "Travel and expense disclosure",
+      publisher: "Government of Alberta",
+      type: "Expense reporting guidance",
+      date: "Accessed December 20, 2026.",
+      url: "https://www.alberta.ca/travel-expense-disclosure",
+      note: "Alberta reports approved expenses under the individual and ministry that incurred them. The province cautions that several months can pass between a transaction and its publication."
+    },
     {
       id: "alberta-music-royalty-workshop-dec18",
       title: "Backstage Pass: Financial Literacy and Royalty Auditing Workshop",
@@ -1249,6 +1267,14 @@ window.AMW_DATA_UPDATES = {
     }
   ],
   briefItems: [
+    {
+      date: "December 20, 2026",
+      label: "International promotion",
+      title: "Fir’s October report gives no cost for music promotion abroad",
+      summary: "Dublin’s Windmill Lane Recording Studios says it hosted Tanya Fir’s delegation during her October 4–13 mission to Ireland and the UK. The $510.38 total in the October expense report covers the minister’s office for the month. The report gives no figure for the trip or the studio visit.",
+      finding: "Alberta’s mission announcement directs readers to individual travel disclosures, which can take months to appear. Check those records for the cost of the trip and whether they identify any spending on music separately from film, television and other activities.",
+      sourceIds: ["acsw-october-office-expenses-dec18", "alberta-travel-disclosure-dec20", "fir-cultural-industries-mission-oct3", "windmill-lane-fir-visit-oct9"]
+    },
     {
       date: "December 19, 2026",
       label: "Artist income",
