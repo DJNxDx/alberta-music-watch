@@ -1,10 +1,46 @@
 window.AMW_DATA_UPDATES = {
   meta: {
-    version: "1.6.90",
-    lastUpdated: "December 20, 2026",
-    currentFinding: "How much did Alberta spend promoting music on Tanya Fir’s trip to Ireland and the UK? The October report gives only office-wide totals."
+    version: "1.6.91",
+    lastUpdated: "December 23, 2026",
+    currentFinding: "If a music project qualifies for the Alberta Media Fund, the AFA excludes the same activities. How many artists secure funding through that other program?"
   },
   sources: [
+    {
+      id: "afa-music-eligibility-dec23",
+      title: "Music Individual Project Funding, 2027 deadlines",
+      publisher: "Alberta Foundation for the Arts",
+      type: "Grant guidelines",
+      date: "Accessed December 23, 2026.",
+      url: "https://www.affta.ab.ca/funding/find-funding/music-individual-project-funding",
+      note: "Applications are due March 1 and September 1, 2027. The AFA lists the Alberta Media Fund as an example of a ministry program where eligibility for the same activities can rule out AFA funding. All project co-owners must meet the individual eligibility criteria."
+    },
+    {
+      id: "afa-artist-independence-dec23",
+      title: "Understanding Arm’s Length Relationships: A Guide for Independent Artists & Collectives",
+      publisher: "Alberta Foundation for the Arts",
+      type: "Grant guidance",
+      date: "Accessed December 23, 2026.",
+      url: "https://affta.ab.ca/sites/default/files/2026-12/AFA%20Webpage%20-%20Arm%27s%20Length%20Requirements_0.pdf",
+      note: "Artists who run incorporated businesses can apply for independent projects. A company may offer discounted rehearsal space, but routing grant money or project revenue through its accounts makes the project ineligible. The test applies to the activities in the application."
+    },
+    {
+      id: "rogers-place-tailgate-dec26",
+      title: "World Juniors Tailgate Concert Series, December 26",
+      publisher: "Rogers Place",
+      type: "Venue calendar",
+      date: "Accessed December 23, 2026.",
+      url: "https://www.rogersplace.com/events/?eid=9632&es=icedis-9632-world-juniors-tailgate-concert-series-2026-12-26",
+      note: "The calendar lists a December 26 concert from 3 to 4:30 p.m. at ICE District Plaza before the Canada–Switzerland game in Edmonton."
+    },
+    {
+      id: "afa-world-juniors-dec21",
+      title: "World Juniors’ Tailgate Concert Series",
+      publisher: "Alberta Foundation for the Arts",
+      type: "Event listing",
+      date: "December 21, 2026. Accessed December 23, 2026.",
+      url: "https://www.affta.ab.ca/news/world-juniors-tailgate-concert-series",
+      note: "The AFA gives December 27 to January 5 as the performance dates for nine free Edmonton events featuring 19 Alberta acts. The listing gives no funding amount."
+    },
     {
       id: "acsw-october-office-expenses-dec18",
       title: "Minister’s Office Expenses, Arts, Culture and Status of Women, October 2026",
@@ -1267,6 +1303,22 @@ window.AMW_DATA_UPDATES = {
     }
   ],
   briefItems: [
+    {
+      date: "December 23, 2026",
+      label: "Artist funding",
+      title: "Eligibility for another grant can rule out AFA music funding",
+      summary: "The Alberta Foundation for the Arts lists a maximum of $18,000 for its 2027 music project grants. Its guidelines exclude projects if the same activities qualify for a grant from the Ministry of Arts, Culture and Status of Women, even if the artist has received no money. Artists who own incorporated companies can apply if the project operates independently of the company and meets the other criteria.",
+      finding: "In 2025–26 the AFA funded 115 of 425 eligible music applications. Those figures do not show how many projects the AFA ruled out because the work qualified for another program. How many of those artists secured funding there?",
+      sourceIds: ["afa-music-eligibility-dec23", "afa-artist-independence-dec23", "afa-impact-2025-26-june19"]
+    },
+    {
+      date: "December 23, 2026",
+      label: "World Juniors concert access",
+      title: "World Juniors concert listings differ on the start date",
+      summary: "Rogers Place lists a World Juniors Tailgate concert at Edmonton’s ICE District Plaza on December 26 from 3 to 4:30 p.m. The Alberta Foundation for the Arts and Bird Creatives both give December 27 as the start date in their descriptions of the nine free events.",
+      finding: "Hockey Canada names the Alberta Music Commission as a partner for the outdoor concerts. Is the December 26 show one of the nine? A confirmed schedule would help audiences plan and give the public a way to check which shows went ahead.",
+      sourceIds: ["rogers-place-tailgate-dec26", "afa-world-juniors-dec21", "bird-world-juniors-tailgate-dec9", "hockey-canada-world-juniors-fan-fest-dec9"]
+    },
     {
       date: "December 20, 2026",
       label: "International promotion",
