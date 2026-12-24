@@ -1,10 +1,19 @@
 window.AMW_DATA_UPDATES = {
   meta: {
-    version: "1.6.91",
-    lastUpdated: "December 23, 2026",
-    currentFinding: "If a music project qualifies for the Alberta Media Fund, the AFA excludes the same activities. How many artists secure funding through that other program?"
+    version: "1.6.92",
+    lastUpdated: "December 24, 2026",
+    currentFinding: "Seven ICE District concerts and two community shows account for all nine advertised World Juniors Tailgate concerts in Edmonton. What is the Alberta Music Commission contributing to the plaza shows?"
   },
   sources: [
+    {
+      id: "ice-district-tailgate-calendar-dec24",
+      title: "World Juniors Tailgate Concert Series, December 2026 and January 2027",
+      publisher: "ICE District",
+      type: "Venue calendar",
+      date: "Accessed December 24, 2026.",
+      url: "https://icedistrict.com/events/",
+      note: "ICE District lists concerts from 3 to 4:30 p.m. on December 26, 28, 29 and 31 and from 5:30 to 7 p.m. on January 2, 4 and 5. Its calendar shows no Tailgate concert on December 27."
+    },
     {
       id: "afa-music-eligibility-dec23",
       title: "Music Individual Project Funding, 2027 deadlines",
@@ -1303,6 +1312,14 @@ window.AMW_DATA_UPDATES = {
     }
   ],
   briefItems: [
+    {
+      date: "December 24, 2026",
+      label: "World Juniors concert access",
+      title: "World Juniors schedule points to December 26 as the first of nine concerts",
+      summary: "The ICE District calendar lists seven World Juniors Tailgate concerts starting December 26 at 3 p.m. Bird Creatives lists two community shows at The Druid on December 30 and Strathcona Community League on January 3. Both Bird and the Alberta Foundation for the Arts still give December 27 as the start date.",
+      finding: "The seven plaza dates and two community shows account for all nine advertised events. Hockey Alberta names the Alberta Music Commission as a partner for the plaza concerts. After the tournament, check which shows went ahead, what artists earned and what the Commission contributed.",
+      sourceIds: ["ice-district-tailgate-calendar-dec24", "rogers-place-tailgate-dec26", "bird-world-juniors-tailgate-dec9", "afa-world-juniors-dec21", "hockey-alberta-world-juniors-dec9"]
+    },
     {
       date: "December 23, 2026",
       label: "Artist funding",
