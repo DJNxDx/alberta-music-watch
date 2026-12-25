@@ -1,10 +1,19 @@
 window.AMW_DATA_UPDATES = {
   meta: {
-    version: "1.6.92",
-    lastUpdated: "December 24, 2026",
-    currentFinding: "Seven ICE District concerts and two community shows account for all nine advertised World Juniors Tailgate concerts in Edmonton. What is the Alberta Music Commission contributing to the plaza shows?"
+    version: "1.6.93",
+    lastUpdated: "December 25, 2026",
+    currentFinding: "Strathcona’s January 3 World Juniors concert shares a community celebration with three other activities. How will organizers count the audience for the music?"
   },
   sources: [
+    {
+      id: "strathcona-rink-celebration-dec23",
+      title: "Rink Celebration",
+      publisher: "Strathcona Community League",
+      type: "Community host notice",
+      date: "December 23, 2026. Accessed December 25, 2026.",
+      url: "https://strathconacommunity.ca/rink-celebration/",
+      note: "The league lists one free celebration from 2 to 5 p.m. on January 3, 2027. It places the World Juniors Tailgate concert alongside the fifth annual rink party, the opening of the community hall’s renovated main floor and the Edmonton Weavers’ Guild open house. It names the Alberta Music Commission as a supporter of Edmonton AMPLIFIED."
+    },
     {
       id: "ice-district-tailgate-calendar-dec24",
       title: "World Juniors Tailgate Concert Series, December 2026 and January 2027",
@@ -1312,6 +1321,14 @@ window.AMW_DATA_UPDATES = {
     }
   ],
   briefItems: [
+    {
+      date: "December 25, 2026",
+      label: "Concert attendance",
+      title: "Four sets by three acts on the bill for Strathcona’s January 3 rink celebration",
+      summary: "Strathcona Community League plans to combine a World Juniors concert with its annual rink party, the opening of the hall’s renovated main floor and a weavers’ open house at one free event in Edmonton. Edmonton AMPLIFIED lists KylaRae for the opening and closing sets, with DAZSH-1 and Angela Begin in between.",
+      finding: "Total attendance at the celebration alone cannot tell us how many people listened to the music. How will organizers estimate the concert audience and avoid counting listeners twice if they stay for several sets?",
+      sourceIds: ["strathcona-rink-celebration-dec23", "edmonton-amplified-strathcona-rsvp-dec13"]
+    },
     {
       date: "December 24, 2026",
       label: "World Juniors concert access",
