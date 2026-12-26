@@ -1,10 +1,19 @@
 window.AMW_DATA_UPDATES = {
   meta: {
-    version: "1.6.93",
-    lastUpdated: "December 25, 2026",
-    currentFinding: "Strathcona’s January 3 World Juniors concert shares a community celebration with three other activities. How will organizers count the audience for the music?"
+    version: "1.6.94",
+    lastUpdated: "December 26, 2026",
+    currentFinding: "Bird Creatives reports 56 participants at an Edmonton studio workshop and nearly $600 raised at The Electric Revue. What did the Alberta Music Commission contribute to these events?"
   },
   sources: [
+    {
+      id: "bird-amplified-recaps-dec26",
+      title: "Edmonton AMPLIFIED community events at LGNDS Studios and CKUA",
+      publisher: "Bird Creatives",
+      type: "Organizer reports",
+      date: "Accessed December 26, 2026. Exact post dates unavailable.",
+      url: "https://ca.linkedin.com/company/bird-creatives",
+      note: "In its LinkedIn updates, Bird Creatives thanks LGNDS Studios for hosting and counts 56 participants. A separate post describes live music at The Electric Revue at CKUA and reports nearly $600 raised for the Edmonton Queer History Project. Bird’s repost describes the same fundraiser."
+    },
     {
       id: "strathcona-rink-celebration-dec23",
       title: "Rink Celebration",
@@ -1321,6 +1330,14 @@ window.AMW_DATA_UPDATES = {
     }
   ],
   briefItems: [
+    {
+      date: "December 26, 2026",
+      label: "Edmonton AMPLIFIED",
+      title: "Bird Creatives reports 56 workshop participants and nearly $600 raised at The Electric Revue",
+      summary: "Bird Creatives says 56 people took part in its free October 24 workshop at LGNDS Studios in Edmonton. It also reports that the November 19 Electric Revue at CKUA raised nearly $600 for the Edmonton Queer History Project.",
+      finding: "The fundraising total leaves the amount the Edmonton Queer History Project received unconfirmed. Bird credits the Alberta Music Commission as a series supporter. What did the Commission contribute to each event, and what did artists and mentors earn?",
+      sourceIds: ["bird-amplified-recaps-dec26", "bird-studio-lab-lgnds-nov24", "bird-electric-revue-access-nov17", "bird-edmonton-amplified-commission-sep16"]
+    },
     {
       date: "December 25, 2026",
       label: "Concert attendance",
