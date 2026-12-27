@@ -1,10 +1,19 @@
 window.AMW_DATA_UPDATES = {
   meta: {
-    version: "1.6.94",
-    lastUpdated: "December 26, 2026",
-    currentFinding: "Bird Creatives reports 56 participants at an Edmonton studio workshop and nearly $600 raised at The Electric Revue. What did the Alberta Music Commission contribute to these events?"
+    version: "1.6.95",
+    lastUpdated: "December 27, 2026",
+    currentFinding: "West Anthem names the National Music Centre as its fiscal agent. Did the Centre receive any of Alberta’s $800,000 in early-action grants on West Anthem’s behalf?"
   },
   sources: [
+    {
+      id: "west-anthem-fiscal-agent-dec27",
+      title: "Frequently Asked Questions",
+      publisher: "West Anthem",
+      type: "Partner FAQ",
+      date: "Page last modified September 17, 2026. Accessed December 27, 2026.",
+      url: "https://www.westanthem.com/faqs/",
+      note: "In its answer to “Is West Anthem a non-profit organization?” West Anthem identifies the National Music Centre as its fiscal agent and explains how donors can direct gifts through the Centre to support West Anthem’s advocacy. The FAQ does not specify whether the Centre administers provincial grants for West Anthem."
+    },
     {
       id: "bird-amplified-recaps-dec26",
       title: "Edmonton AMPLIFIED community events at LGNDS Studios and CKUA",
@@ -1330,6 +1339,14 @@ window.AMW_DATA_UPDATES = {
     }
   ],
   briefItems: [
+    {
+      date: "December 27, 2026",
+      label: "Grant reporting",
+      title: "West Anthem names the National Music Centre as its fiscal agent",
+      summary: "West Anthem says donors can support its advocacy through the National Music Centre. Alberta named both organizations when it announced $800,000 in early-action grants. The provincial payment table lists $400,000 to the Centre on September 17 under the Cultural Industries Initiative.",
+      finding: "The table does not say whether that payment involved the Action Plan or West Anthem. Publishing the agreement number, payee, amount and project for each early-action grant would let readers trace the money without counting it twice.",
+      sourceIds: ["west-anthem-fiscal-agent-dec27", "afa-launch", "acsw-grant-payments-partners-oct16"]
+    },
     {
       date: "December 26, 2026",
       label: "Edmonton AMPLIFIED",
