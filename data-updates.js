@@ -1,10 +1,28 @@
 window.AMW_DATA_UPDATES = {
   meta: {
-    version: "1.6.95",
-    lastUpdated: "December 27, 2026",
-    currentFinding: "West Anthem names the National Music Centre as its fiscal agent. Did the Centre receive any of Alberta’s $800,000 in early-action grants on West Anthem’s behalf?"
+    version: "1.6.96",
+    lastUpdated: "December 28, 2026",
+    currentFinding: "Public listings account for all 19 acts advertised for Edmonton’s World Juniors Tailgate concerts. Which acts performed, and what did they earn?"
   },
   sources: [
+    {
+      id: "rogers-place-tailgate-lineup-dec28",
+      title: "2027 IIHF World Junior Championship",
+      publisher: "Rogers Place",
+      type: "Venue schedule",
+      date: "Accessed December 28, 2026.",
+      url: "https://www.rogersplace.com/2027-iihf-world-junior-championship/",
+      note: "The Tailgate table lists two acts on each of seven ICE District Plaza dates, beginning with Zoo! and Soul Smash on December 26 and ending with Zephyr Twins and Shaela Miller on January 5. Rogers Place identifies Bird Creatives as producer and credits provincial support for Edmonton AMPLIFIED through the Alberta Music Commission."
+    },
+    {
+      id: "druid-tailgate-lineup-dec30",
+      title: "Robyn Ashley with The Barkells at The Druid Irish Pub",
+      publisher: "Bandsintown",
+      type: "Concert listing",
+      date: "Scheduled for December 30, 2026. Accessed December 28, 2026.",
+      url: "https://www.bandsintown.com/e/109276529-robyn-ashley-at-the-druid-irish-pub?came_from=209",
+      note: "The listing names both acts and identifies the free, adults-only Edmonton show from 4:30 to 7 p.m. as part of the World Juniors Tailgate Concert Series."
+    },
     {
       id: "west-anthem-fiscal-agent-dec27",
       title: "Frequently Asked Questions",
@@ -1339,6 +1357,14 @@ window.AMW_DATA_UPDATES = {
     }
   ],
   briefItems: [
+    {
+      date: "December 28, 2026",
+      label: "Edmonton AMPLIFIED",
+      title: "Public schedules name all 19 acts across nine World Juniors concerts",
+      summary: "Rogers Place names 14 acts across seven ICE District Plaza concerts. Bandsintown lists Robyn Ashley and The Barkells at The Druid on December 30. Edmonton AMPLIFIED lists three more acts at Strathcona Community League on January 3. We counted KylaRae once for the opening and closing sets.",
+      finding: "The schedules do not confirm whether Zoo! and Soul Smash performed on December 26. A report from Bird Creatives listing the acts that played, their fees and the Alberta Music Commission’s contribution would let readers check what the series delivered.",
+      sourceIds: ["rogers-place-tailgate-lineup-dec28", "druid-tailgate-lineup-dec30", "edmonton-amplified-strathcona-rsvp-dec13", "bird-world-juniors-tailgate-dec9"]
+    },
     {
       date: "December 27, 2026",
       label: "Grant reporting",
