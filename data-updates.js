@@ -1,10 +1,28 @@
 window.AMW_DATA_UPDATES = {
   meta: {
-    version: "1.6.96",
-    lastUpdated: "December 28, 2026",
-    currentFinding: "Public listings account for all 19 acts advertised for Edmonton’s World Juniors Tailgate concerts. Which acts performed, and what did they earn?"
+    version: "1.6.97",
+    lastUpdated: "December 29, 2026",
+    currentFinding: "FACTOR names five Alberta acts for Edmonton’s Northern Arts Conference showcase. How did the presenters select them, and what fees did they offer?"
   },
   sources: [
+    {
+      id: "factor-nac-showcase-dec15",
+      title: "NAC Showcase Edmonton January 21",
+      publisher: "FACTOR",
+      type: "Showcase announcement",
+      date: "December 15, 2026, according to FACTOR’s News & Events archive. Accessed December 29, 2026.",
+      url: "https://www.factor.ca/news-and-events/nac-showcase-edmonton-january-21/",
+      note: "FACTOR lists the Northern Arts Conference, Alberta Music and FACTOR as presenters, names five acts and tags the showcase #FACTORfunded. It says the public can attend and that conference and Winterruption pass holders pay no extra admission. It gives no funding amount or artist fees."
+    },
+    {
+      id: "alberta-music-nac-dec16",
+      title: "Northern Arts Conference",
+      publisher: "Alberta Music",
+      type: "Partner announcement",
+      date: "December 16, 2026. Accessed December 29, 2026.",
+      url: "https://www.albertamusic.org/2026/12/16591/",
+      note: "Alberta Music lists all seven Action Plan priorities as a guide for conference topics. The notice distinguishes the January 21 showcase for five emerging acts ready to perform in export markets from additional performance slots at Winterruption YEG."
+    },
     {
       id: "rogers-place-tailgate-lineup-dec28",
       title: "2027 IIHF World Junior Championship",
@@ -1357,6 +1375,14 @@ window.AMW_DATA_UPDATES = {
     }
   ],
   briefItems: [
+    {
+      date: "December 29, 2026",
+      label: "Artist development",
+      title: "FACTOR names five Alberta acts for the Northern Arts Conference showcase",
+      summary: "FACTOR lists Verttigo, Stormy Lake, Frank Mighty, Kaeley Jade and Birds Bear Arms for January 21, 2027 at the Dive Bar in Edmonton. The show is open to the public. Conference and Winterruption pass holders can attend at no extra charge.",
+      finding: "FACTOR says it funds the showcase. Alberta Music says the conference aims to align with the Music Action Plan. Neither notice identifies a contribution from the Alberta Music Commission. How did the presenters choose the acts, and what fees did they offer? After the show, track whether contacts made there lead to bookings outside Alberta.",
+      sourceIds: ["factor-nac-showcase-dec15", "alberta-music-nac-dec16", "winterruption-northern-arts-conference-nov11"]
+    },
     {
       date: "December 28, 2026",
       label: "Edmonton AMPLIFIED",
