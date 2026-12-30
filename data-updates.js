@@ -1,10 +1,19 @@
 window.AMW_DATA_UPDATES = {
   meta: {
-    version: "1.6.97",
-    lastUpdated: "December 29, 2026",
-    currentFinding: "FACTOR names five Alberta acts for Edmonton’s Northern Arts Conference showcase. How did the presenters select them, and what fees did they offer?"
+    version: "1.6.98",
+    lastUpdated: "December 30, 2026",
+    currentFinding: "Can lesser-known acts find a small venue they can afford? Alberta’s Music Action Plan calls for a venue directory in 2026 and a closer look at access barriers in 2027–28."
   },
   sources: [
+    {
+      id: "tim-mah-calgary-jazz-dec28",
+      title: "Tim Mah’s Recommended Canadian Jazz Albums of 2026",
+      publisher: "Four on the Floor",
+      type: "Stakeholder commentary",
+      date: "December 28, 2026. Accessed December 30, 2026.",
+      url: "https://jonmccaslinjazzdrummer.blogspot.com/2026/12/tim-mahs-recommended-canadian-jazz.html",
+      note: "In the introduction to his year-end selections, Jazz Today host Tim Mah discusses Calgary audiences, the Music Action Plan and the appointment of the first Commissioner. He gives his own assessment of the local jazz scene."
+    },
     {
       id: "factor-nac-showcase-dec15",
       title: "NAC Showcase Edmonton January 21",
@@ -1376,6 +1385,14 @@ window.AMW_DATA_UPDATES = {
   ],
   briefItems: [
     {
+      date: "December 30, 2026",
+      label: "Venue access",
+      title: "Calgary jazz host Tim Mah calls for more affordable small venues",
+      summary: "In his year-end review, CJSW’s Tim Mah says well-known jazz acts sold out large Calgary theatres while artists with less name recognition struggled to build an audience. He wants governments to invest in smaller spaces that artists and listeners can afford, music education and audience development.",
+      finding: "On page 19, the Action Plan calls for a venue directory with booking details in 2026 (4.2). It sets 2027–28 for exploring how to reduce barriers to using existing spaces (4.1). Can artists see rental rates and available dates? How many first-time renters book a room and return for a second show?",
+      sourceIds: ["tim-mah-calgary-jazz-dec28", "action-plan"]
+    },
+    {
       date: "December 29, 2026",
       label: "Artist development",
       title: "FACTOR names five Alberta acts for the Northern Arts Conference showcase",
@@ -2307,6 +2324,12 @@ window.AMW_DATA_UPDATES = {
     }
   ],
   reactions: [
+    {
+      label: "Calgary jazz",
+      title: "Who can build a following in Calgary?",
+      summary: "Tim Mah welcomes the attention Alberta’s music sector has received from public officials. He wants support for small venues where lesser-known artists can reach listeners, alongside investment in education and audience development.",
+      sourceIds: ["tim-mah-calgary-jazz-dec28"]
+    },
     {
       label: "Appointment reaction",
       title: "NMC and West Anthem welcome the Commissioner",
