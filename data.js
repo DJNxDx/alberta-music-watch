@@ -637,9 +637,9 @@ window.AMW_DATA = {
       label: "Women in Technical and Applied Arts Scholarship",
       amount: 50000,
       display: "$50K program total",
-      status: "Current intake closed",
-      detail: "The official page says up to 20 recipients receive $2,500 each and the scholarship is expected to reopen in September 2026. No Action Plan-specific access expansion is posted.",
-      sourceIds: ["women-tech-arts-scholarship", "action-plan"]
+      status: "2026–27 intake closed",
+      detail: "Alberta plans 20 awards of $2,500 across cultural industries, with payments expected in February and March 2027. The program lists no separate allocation for music.",
+      sourceIds: ["women-tech-arts-intake-dec31", "women-tech-arts-scholarship", "action-plan"]
     }
   ],
   fundingQuestions: [
