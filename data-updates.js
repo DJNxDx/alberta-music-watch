@@ -1,10 +1,28 @@
 window.AMW_DATA_UPDATES = {
   meta: {
-    version: "1.6.98",
-    lastUpdated: "December 30, 2026",
-    currentFinding: "Can lesser-known acts find a small venue they can afford? Alberta’s Music Action Plan calls for a venue directory in 2026 and a closer look at access barriers in 2027–28."
+    version: "1.6.99",
+    lastUpdated: "December 31, 2026",
+    currentFinding: "Alberta lists live sound engineering and music degrees among its technical arts scholarship examples. How many music students applied for the 20 awards?"
   },
   sources: [
+    {
+      id: "women-tech-arts-intake-dec31",
+      title: "Women in Technical and Applied Arts Scholarship, 2026–27 intake",
+      publisher: "Government of Alberta",
+      type: "Scholarship program",
+      date: "Accessed December 31, 2026.",
+      url: "https://www.alberta.ca/women-in-technical-and-applied-arts-scholarship",
+      note: "Alberta lists September 14 to October 30, 2026 as the application window and confirms the intake has closed. It expects to notify applicants in February 2027, issue payments in February and March and reopen applications in fall 2027."
+    },
+    {
+      id: "women-tech-arts-examples-dec31",
+      title: "Examples of areas of study in technical and applied arts",
+      publisher: "Government of Alberta",
+      type: "Program guidance",
+      date: "PDF metadata dated August 27, 2024. Accessed December 31, 2026.",
+      url: "https://www.alberta.ca/system/files/acsw-examples-areas-of-study-in-technical-and-applied-arts.pdf",
+      note: "The scholarship page links to this non-exhaustive list. Examples include live sound engineering, mixing and mastering, digital audio production and bachelor’s and master’s degrees in music. Applicants must also meet the program’s other eligibility requirements."
+    },
     {
       id: "tim-mah-calgary-jazz-dec28",
       title: "Tim Mah’s Recommended Canadian Jazz Albums of 2026",
@@ -1385,6 +1403,14 @@ window.AMW_DATA_UPDATES = {
   ],
   briefItems: [
     {
+      date: "December 31, 2026",
+      label: "Scholarship access",
+      title: "Alberta’s technical arts scholarship lists live sound engineering and music degrees",
+      summary: "The 2026–27 Women in Technical and Applied Arts Scholarship intake closed October 30. Alberta lists 20 awards of $2,500 across cultural industries. The $50,000 total matches the May baseline. Applicants can expect decisions in February 2027.",
+      finding: "Action 5.1 asks ministries to explore ways to widen access in 2026. The province still links to a list of examples dated 2024 in the PDF metadata. Those examples alone cannot show whether access expanded. How many music students applied this year, and how many will receive awards compared with the previous intake?",
+      sourceIds: ["women-tech-arts-intake-dec31", "women-tech-arts-examples-dec31", "women-tech-arts-scholarship", "action-plan"]
+    },
+    {
       date: "December 30, 2026",
       label: "Venue access",
       title: "Calgary jazz host Tim Mah calls for more affordable small venues",
@@ -2282,6 +2308,12 @@ window.AMW_DATA_UPDATES = {
     }
   ],
   promises: [
+    {
+      id: "5.1",
+      evidence: "Alberta lists live sound engineering and music degrees as examples for the closed 2026–27 intake. The published award budget matches May’s $50,000. The program materials do not say what changes ministries considered under Action 5.1.",
+      auditQuestion: "What did ministries explore in 2026, and how did music applications and awards compare with the previous intake?",
+      sourceIds: ["action-plan", "women-tech-arts-intake-dec31", "women-tech-arts-examples-dec31", "women-tech-arts-scholarship"]
+    },
     {
       id: "1.1",
       status: "Partially delivered",
