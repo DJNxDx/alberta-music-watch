@@ -1,10 +1,37 @@
 window.AMW_DATA_UPDATES = {
   meta: {
-    version: "1.6.99",
-    lastUpdated: "December 31, 2026",
-    currentFinding: "Alberta lists live sound engineering and music degrees among its technical arts scholarship examples. How many music students applied for the 20 awards?"
+    version: "1.6.100",
+    lastUpdated: "January 1, 2027",
+    currentFinding: "Alberta’s plan called for a central venue directory in 2026. Where can musicians compare rooms and find out how to book them?"
   },
   sources: [
+    {
+      id: "alberta-music-venue-filter-jan1",
+      title: "Member Directory filtered by Venue",
+      publisher: "Alberta Music",
+      type: "Member directory",
+      date: "Accessed January 1, 2027.",
+      url: "https://www.albertamusic.org/member-directory/?directory-industry-role%5B%5D=venue",
+      note: "We counted 19 profiles under the Venue filter. Alberta Music labels 13 Calgary and six Edmonton. Two profiles named The Gateway link to the same website. The city labels describe member profiles and may differ from the locations of the rooms."
+    },
+    {
+      id: "cada-spaces-directory-jan1",
+      title: "What’s New in our Community Directory",
+      publisher: "Calgary Arts Development",
+      type: "Sector source",
+      date: "May 21, 2024. Accessed January 1, 2027.",
+      url: "https://calgaryartsdevelopment.com/news-information/blog/whats-new-in-our-community-directory/",
+      note: "Calgary Arts Development explains that it introduced a temporary Spaces directory after SpaceFinder Alberta closed. It later removed the directory because other Calgary websites already helped artists find and promote spaces."
+    },
+    {
+      id: "arts-habitat-music-spaces-jan1",
+      title: "Music Spaces",
+      publisher: "Arts Habitat Edmonton",
+      type: "Venue listings",
+      date: "Accessed January 1, 2027.",
+      url: "https://www.artshab.com/bookings/performance/music/",
+      note: "Arts Habitat lists four rooms across two Edmonton sites, with seating capacities, equipment, accessibility details, rates, minimum bookings and a link to request a booking. The Solarium at ArtsHub Ortona seats 115 and lists a rate of $150 per hour with a four-hour minimum."
+    },
     {
       id: "women-tech-arts-intake-dec31",
       title: "Women in Technical and Applied Arts Scholarship, 2026–27 intake",
@@ -1403,6 +1430,14 @@ window.AMW_DATA_UPDATES = {
   ],
   briefItems: [
     {
+      date: "January 1, 2027",
+      label: "Venue directory",
+      title: "Where can musicians find the central venue directory Alberta planned for 2026?",
+      summary: "Action 4.2 calls for venue contacts, room specifications and booking details. We found no link to a central directory on the Commission’s pages. Alberta Music’s separate member directory returned 19 profiles under Venue. Two entries for The Gateway link to the same website, so the profile count alone cannot tell us how many distinct venues artists can book.",
+      finding: "Calgary Arts Development retired a temporary directory because other sites offered similar help. Arts Habitat Edmonton shows what artists can compare today. It lists the 115-seat Solarium at $150 an hour with a four-hour minimum. Who will keep a provincial directory current? How many rooms in each community have booking details that operators have verified?",
+      sourceIds: ["action-plan", "commission-page", "action-plan-page", "amplifying-opportunities", "alberta-music-venue-filter-jan1", "cada-spaces-directory-jan1", "arts-habitat-music-spaces-jan1"]
+    },
+    {
       date: "December 31, 2026",
       label: "Scholarship access",
       title: "Alberta’s technical arts scholarship lists live sound engineering and music degrees",
@@ -2308,6 +2343,12 @@ window.AMW_DATA_UPDATES = {
     }
   ],
   promises: [
+    {
+      id: "4.2",
+      evidence: "On January 1, 2027, we found no link to the planned central venue directory on the Commission, Action Plan or Amplifying opportunities pages. Alberta Music lists member profiles by role. Arts Habitat Edmonton publishes booking terms for four rooms. Neither identifies its listings as the provincial directory.",
+      auditQuestion: "Where is the directory, how many distinct rooms does it cover by community, and when did each operator last verify the contact, specifications and booking terms?",
+      sourceIds: ["action-plan", "commission-page", "action-plan-page", "amplifying-opportunities", "alberta-music-venue-filter-jan1", "arts-habitat-music-spaces-jan1"]
+    },
     {
       id: "5.1",
       evidence: "Alberta lists live sound engineering and music degrees as examples for the closed 2026–27 intake. The published award budget matches May’s $50,000. The program materials do not say what changes ministries considered under Action 5.1.",
