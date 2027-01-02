@@ -1,10 +1,46 @@
 window.AMW_DATA_UPDATES = {
   meta: {
-    version: "1.6.100",
-    lastUpdated: "January 1, 2027",
-    currentFinding: "Alberta’s plan called for a central venue directory in 2026. Where can musicians compare rooms and find out how to book them?"
+    version: "1.6.101",
+    lastUpdated: "January 2, 2027",
+    currentFinding: "Women in Music Canada’s Alberta chapter had funding for meet-ups in 2025. What opportunities did Alberta’s Music Action Plan add in 2026?"
   },
   sources: [
+    {
+      id: "west-anthem-wim-meetups-jan2",
+      title: "Women in Music Canada Meet-Ups",
+      publisher: "West Anthem",
+      type: "Project description",
+      date: "March 31 to December 13, 2025. Accessed January 2, 2027.",
+      url: "https://www.westanthem.com/women-in-music-meet-ups/",
+      note: "All Good Promotion & Marketing and Women in Music Alberta planned networking and mentorship at festivals and conferences. West Anthem advertises a September 6 conversation circle. Its grant report lists $3,681 for the Alberta chapter and a goal of six meet-ups on printed page 8. Neither record confirms how many took place."
+    },
+    {
+      id: "wim-alberta-winterruption-jan2",
+      title: "Alberta chapter and Winterruption coffee event",
+      publisher: "Women in Music Canada",
+      type: "Chapter listing and poster",
+      date: "Accessed January 2, 2027.",
+      url: "https://womeninmusic.ca/chapters/alberta/",
+      note: "The chapter lists a networking and career planning session at CKUA from 10:30 to 11:30 a.m. Its text gives Thursday, January 21, 2026. The poster mentions 2027 career goals and shows the Alberta government logo without specifying a contribution."
+    },
+    {
+      id: "wim-ckua-rsvp-jan2",
+      title: "Coffee, Connections & Career Goals with Women in Music Canada",
+      publisher: "Women in Music Canada",
+      type: "Public RSVP form",
+      date: "Accessed January 2, 2027.",
+      url: "https://forms.gle/SxCAR3CWeF6bCXbg7",
+      note: "The form linked from the Alberta chapter page says attendance is free, identifies Edmonton’s CKUA Radio Building and repeats Thursday, January 21, 2026. January 21 fell on a Wednesday in 2026."
+    },
+    {
+      id: "winterruption-nac-schedule-jan2",
+      title: "Northern Arts Conference 2027 Schedule",
+      publisher: "Winterruption YEG",
+      type: "Conference schedule",
+      date: "Accessed January 2, 2027.",
+      url: "https://winterruptionyeg.com/northern-arts-conference/northern-arts-conference-2027-schedule/",
+      note: "The first listing for Thursday, January 21, 2027 is an 11:45 a.m. welcome lunch presented by Alberta Music. The conference schedule does not list the earlier Women in Music Canada session."
+    },
     {
       id: "alberta-music-venue-filter-jan1",
       title: "Member Directory filtered by Venue",
@@ -1430,6 +1466,14 @@ window.AMW_DATA_UPDATES = {
   ],
   briefItems: [
     {
+      date: "January 2, 2027",
+      label: "Women in Music Canada",
+      title: "Women in Music Canada had funding for Alberta meet-ups before the Action Plan",
+      summary: "West Anthem’s 2025 report lists a $3,681 grant for the Alberta chapter, which aimed to hold six meet-ups. The chapter now advertises a free session at CKUA in Edmonton. The date needs confirmation. Both the listing and RSVP form say Thursday, January 21, 2026, which was a Wednesday. Winterruption’s conference schedule for Thursday, January 21, 2027 starts at 11:45 a.m. and omits the 10:30 a.m. session.",
+      finding: "Action 5.3 called for Alberta to work with Women in Music Canada in 2026. The event poster carries the provincial logo but gives no funding details. What did the partners do together in 2026, and how many Alberta participants gained mentors, paid work or bookings outside the province?",
+      sourceIds: ["action-plan", "west-anthem-grant-wrapup-2026", "west-anthem-wim-meetups-jan2", "wim-alberta-winterruption-jan2", "wim-ckua-rsvp-jan2", "winterruption-nac-schedule-jan2"]
+    },
+    {
       date: "January 1, 2027",
       label: "Venue directory",
       title: "Where can musicians find the central venue directory Alberta planned for 2026?",
@@ -2343,6 +2387,12 @@ window.AMW_DATA_UPDATES = {
     }
   ],
   promises: [
+    {
+      id: "5.3",
+      evidence: "Alberta links to the chapter, which had a $3,681 grant for meet-ups in 2025. Its Winterruption poster displays the Alberta government logo. The public event materials do not explain what the province contributed under Action 5.3.",
+      auditQuestion: "What did Alberta and Women in Music Canada agree to do in 2026? Which opportunities were new, who participated and what paid work followed in Canada or abroad?",
+      sourceIds: ["action-plan", "amplifying-opportunities", "west-anthem-grant-wrapup-2026", "west-anthem-wim-meetups-jan2", "wim-alberta-winterruption-jan2", "wim-ckua-rsvp-jan2"]
+    },
     {
       id: "4.2",
       evidence: "On January 1, 2027, we found no link to the planned central venue directory on the Commission, Action Plan or Amplifying opportunities pages. Alberta Music lists member profiles by role. Arts Habitat Edmonton publishes booking terms for four rooms. Neither identifies its listings as the provincial directory.",
